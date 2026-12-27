@@ -3,6 +3,7 @@ message: "If you use this synthetic bank statement dataset or benchmark, please 
 title: "Synthetic US Bank Statement PDFs, Reconciliation Benchmarks, and QuickBooks Online / Xero Reference CSV Dataset"
 version: 1.0.1
 date-released: 2026-12-27
+doi: 10.5281/zenodo.25695826
 license: CC-BY-4.0
 authors:
   - name: "BalanceXL Team"

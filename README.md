@@ -1,10 +1,12 @@
 # Synthetic US Bank Statement PDFs & Accounting CSV Benchmark (`v1.0.1`)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25695826.svg)](https://doi.org/10.5281/zenodo.25695826)
 [![Kaggle Dataset](https://img.shields.io/badge/Kaggle-Dataset-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/shuhanup/us-bank-statement-pdfs-and-qboxero-csv-benchmark)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 A **100% synthetic, fictional** dataset of **18 US checking bank statement PDFs**, canonical integer-cent ground-truth manifests, reference **Excel**, **QuickBooks Online (3-column CSV)**, and **Xero (precoded CSV)** exports, intentionally broken CSV import fixtures, and a zero-dependency Python verifier (`verify_balance.py`).
 
+- **Zenodo archive (DOI)**: https://doi.org/10.5281/zenodo.25695826
 - **Kaggle mirror**: https://www.kaggle.com/datasets/shuhanup/us-bank-statement-pdfs-and-qboxero-csv-benchmark
 - **GitHub releases**: https://github.com/SHUHANTIAN/us-bank-statement-samples/releases
 
@@ -140,8 +142,9 @@ Licensed under **Creative Commons Attribution 4.0 International (`CC-BY-4.0`)**.
   year         = 2026,
   month        = dec,
   version      = {1.0.0},
-  publisher    = {GitHub / BalanceXL},
-  url          = {https://github.com/SHUHANTIAN/us-bank-statement-samples},
-  note         = {Maintained by BalanceXL (https://balancexl.com). Licensed under CC-BY-4.0.}
+  publisher    = {Zenodo / GitHub / BalanceXL},
+  doi          = {10.5281/zenodo.25695826},
+  url          = {https://doi.org/10.5281/zenodo.25695826},
+  note         = {GitHub: https://github.com/SHUHANTIAN/us-bank-statement-samples | Kaggle: https://www.kaggle.com/datasets/shuhanup/us-bank-statement-pdfs-and-qboxero-csv-benchmark | Maintained by BalanceXL (https://balancexl.com). Licensed under CC-BY-4.0.}
 }
 ```
