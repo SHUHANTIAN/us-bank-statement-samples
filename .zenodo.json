@@ -30,6 +30,11 @@
       "identifier": "https://balancexl.com/tools/qbo-xero-csv-checker",
       "relation": "isReferencedBy",
       "scheme": "url"
+    },
+    {
+      "identifier": "https://www.kaggle.com/datasets/shuhanup/us-bank-statement-pdfs-and-qboxero-csv-benchmark",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
     }
   ]
 }

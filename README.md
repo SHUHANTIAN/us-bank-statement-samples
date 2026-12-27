@@ -1,6 +1,12 @@
-# Synthetic US Bank Statement PDFs & Accounting CSV Benchmark (`v1.0.0`)
+# Synthetic US Bank Statement PDFs & Accounting CSV Benchmark (`v1.0.1`)
+
+[![Kaggle Dataset](https://img.shields.io/badge/Kaggle-Dataset-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/shuhanup/us-bank-statement-pdfs-and-qboxero-csv-benchmark)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 A **100% synthetic, fictional** dataset of **18 US checking bank statement PDFs**, canonical integer-cent ground-truth manifests, reference **Excel**, **QuickBooks Online (3-column CSV)**, and **Xero (precoded CSV)** exports, intentionally broken CSV import fixtures, and a zero-dependency Python verifier (`verify_balance.py`).
+
+- **Kaggle mirror**: https://www.kaggle.com/datasets/shuhanup/us-bank-statement-pdfs-and-qboxero-csv-benchmark
+- **GitHub releases**: https://github.com/SHUHANTIAN/us-bank-statement-samples/releases
 
 Built for bookkeepers, accounting software engineers, and OCR/LLM benchmarkers who need realistic multi-bank US statement layouts and strict reconciliation fault cases without touching private customer financial documents.
 

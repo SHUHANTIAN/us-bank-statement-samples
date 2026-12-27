@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this synthetic bank statement dataset or benchmark, please cite it as below."
 title: "Synthetic US Bank Statement PDFs, Reconciliation Benchmarks, and QuickBooks Online / Xero Reference CSV Dataset"
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-12-27
 license: CC-BY-4.0
 authors:
