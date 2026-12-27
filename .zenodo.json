@@ -1,0 +1,35 @@
+{
+  "title": "Synthetic US Bank Statement PDFs, Reconciliation Benchmarks, and QuickBooks Online / Xero Reference CSV Dataset",
+  "upload_type": "dataset",
+  "description": "<p>A 100% synthetic, fictional dataset of 18 US checking bank statement PDFs designed for PDF table-extraction testing, OCR/VLM benchmarking, pure-code balance reconciliation checks (integer cents, 0-cent tolerance), and QuickBooks Online / Xero CSV import validation.</p><p>Includes multi-month Chase-style statements with an intentional missing month (November 2026), Bank of America-style section-total statements, Wells Fargo-style split debit/credit statements, an unknown credit union layout (both text-layer and image-only rasterized scan), 10 targeted reconciliation fault/edge-case fixtures (including a $0.01 mismatch, -$10.00 closing mismatch, flipped sign, corrupted running balance, missing row, no running balance column, and a documented offsetting-error math blind spot), integer-cent ground-truth JSON/CSV files, reference Excel/QBO/Xero exports, 3 intentionally broken CSV import fixtures, and a stdlib-only verifier script (<code>verify_balance.py</code>).</p><p>All names, account numbers, merchants, and dollar amounts are fictional. Safe for CI, research, LLM/OCR evaluation, and accounting software import tests. Maintained by <a href=\"https://balancexl.com/\">BalanceXL Team</a>. Free local browser-only CSV validator: <a href=\"https://balancexl.com/tools/qbo-xero-csv-checker\">QBO &amp; Xero CSV Format Checker</a>.</p>",
+  "creators": [
+    {
+      "name": "BalanceXL Team",
+      "affiliation": "BalanceXL"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "bank statements",
+    "synthetic dataset",
+    "bookkeeping",
+    "QuickBooks Online CSV",
+    "Xero CSV",
+    "bank reconciliation",
+    "PDF table extraction",
+    "OCR benchmark",
+    "accounting"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://balancexl.com/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://balancexl.com/tools/qbo-xero-csv-checker",
+      "relation": "isReferencedBy",
+      "scheme": "url"
+    }
+  ]
+}

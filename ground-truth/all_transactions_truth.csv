@@ -1,0 +1,176 @@
+source_file,bank_style,account_last4,date,description,amount_cents,amount_usd,check_number,running_balance_usd
+chase_2026-09.pdf,chase_style,4321,2026-09-02,Payroll Northwind Traders PPD ID 9000123456 Direct Deposit,47432,474.32,,5597.77
+chase_2026-09.pdf,chase_style,4321,2026-09-04,Con Ed Of NY Utility Payment Web ID 1300000000,-72605,-726.05,,4871.72
+chase_2026-09.pdf,chase_style,4321,2026-09-06,Interest Payment,444486,4444.86,,9316.58
+chase_2026-09.pdf,chase_style,4321,2026-09-08,Stripe Transfer ST-77AB2 Online Sales,441219,4412.19,,13728.77
+chase_2026-09.pdf,chase_style,4321,2026-09-11,Check 1055,-29550,-295.50,1055,13433.27
+chase_2026-09.pdf,chase_style,4321,2026-09-12,Intuit Quickbooks Online Subscription Card 1234,-68392,-683.92,,12749.35
+chase_2026-09.pdf,chase_style,4321,2026-09-12,Zelle Payment From Maple Leaf Design LLC,194370,1943.70,,14693.05
+chase_2026-09.pdf,chase_style,4321,2026-09-14,Interest Payment,28855,288.55,,14981.60
+chase_2026-09.pdf,chase_style,4321,2026-09-14,Costco Whse 0219 Brooklyn NY Card 1234,-9923,-99.23,,14882.37
+chase_2026-09.pdf,chase_style,4321,2026-09-15,Check 1053,-37294,-372.94,1053,14509.43
+chase_2026-09.pdf,chase_style,4321,2026-09-15,Check 1054,-60149,-601.49,1054,13907.94
+chase_2026-09.pdf,chase_style,4321,2026-09-16,Rent Payment Harborview Properties Web ID 4400012,-61383,-613.83,,13294.11
+chase_2026-09.pdf,chase_style,4321,2026-09-18,Rent Payment Harborview Properties Web ID 4400012,-67446,-674.46,,12619.65
+chase_2026-09.pdf,chase_style,4321,2026-09-18,Stripe Transfer ST-77AB2 Online Sales,56817,568.17,,13187.82
+chase_2026-09.pdf,chase_style,4321,2026-09-18,Square Inc Deposit 261102 Brightside Cafe,403723,4037.23,,17225.05
+chase_2026-09.pdf,chase_style,4321,2026-09-22,ADP Payroll Fees ADP Fees PPD ID 9333006036,-58885,-588.85,,16636.20
+chase_2026-09.pdf,chase_style,4321,2026-09-22,Payroll Northwind Traders PPD ID 9000123456 Direct Deposit,227701,2277.01,,18913.21
+chase_2026-09.pdf,chase_style,4321,2026-09-22,Amazon Mktplace Pmts Amzn.Com/Bill WA Card 1234,-82024,-820.24,,18092.97
+chase_2026-09.pdf,chase_style,4321,2026-09-22,Interest Payment,22408,224.08,,18317.05
+chase_2026-09.pdf,chase_style,4321,2026-09-22,Mobile Deposit Ref Number 4471023,373846,3738.46,,22055.51
+chase_2026-09.pdf,chase_style,4321,2026-09-24,Square Inc Deposit 261102 Brightside Cafe,417405,4174.05,,26229.56
+chase_2026-09.pdf,chase_style,4321,2026-09-24,Payroll Northwind Traders PPD ID 9000123456 Direct Deposit,51401,514.01,,26743.57
+chase_2026-09.pdf,chase_style,4321,2026-09-26,Mobile Deposit Ref Number 4471023,76519,765.19,,27508.76
+chase_2026-09.pdf,chase_style,4321,2026-09-27,Rent Payment Harborview Properties Web ID 4400012,-25042,-250.42,,27258.34
+chase_2026-09.pdf,chase_style,4321,2026-09-28,Check 1052,-29930,-299.30,1052,26959.04
+chase_2026-09.pdf,chase_style,4321,2026-09-30,Payroll Northwind Traders PPD ID 9000123456 Direct Deposit,35771,357.71,,27316.75
+chase_2026-10.pdf,chase_style,4321,2026-10-02,Monthly Service Fee,-4637,-46.37,,27270.38
+chase_2026-10.pdf,chase_style,4321,2026-10-02,Zelle Payment From Maple Leaf Design LLC,243998,2439.98,,29710.36
+chase_2026-10.pdf,chase_style,4321,2026-10-02,ADP Payroll Fees ADP Fees PPD ID 9333006036,-87983,-879.83,,28830.53
+chase_2026-10.pdf,chase_style,4321,2026-10-03,Zelle Payment To Riverside Landscaping Co,-67658,-676.58,,28153.95
+chase_2026-10.pdf,chase_style,4321,2026-10-03,Amazon Mktplace Pmts Amzn.Com/Bill WA Card 1234,-79264,-792.64,,27361.31
+chase_2026-10.pdf,chase_style,4321,2026-10-04,ADP Payroll Fees ADP Fees PPD ID 9333006036,-87328,-873.28,,26488.03
+chase_2026-10.pdf,chase_style,4321,2026-10-05,Mobile Deposit Ref Number 4471023,195758,1957.58,,28445.61
+chase_2026-10.pdf,chase_style,4321,2026-10-05,Starbucks Store 01234 New York NY Card 1234,-66357,-663.57,,27782.04
+chase_2026-10.pdf,chase_style,4321,2026-10-06,Intuit Quickbooks Online Subscription Card 1234,-44872,-448.72,,27333.32
+chase_2026-10.pdf,chase_style,4321,2026-10-09,Costco Whse 0219 Brooklyn NY Card 1234,-32797,-327.97,,27005.35
+chase_2026-10.pdf,chase_style,4321,2026-10-13,Mobile Deposit Ref Number 4471023,25693,256.93,,27262.28
+chase_2026-10.pdf,chase_style,4321,2026-10-13,ADP Payroll Fees ADP Fees PPD ID 9333006036,-50890,-508.90,,26753.38
+chase_2026-10.pdf,chase_style,4321,2026-10-13,Starbucks Store 01234 New York NY Card 1234,-65887,-658.87,,26094.51
+chase_2026-10.pdf,chase_style,4321,2026-10-14,Rent Payment Harborview Properties Web ID 4400012,-61900,-619.00,,25475.51
+chase_2026-10.pdf,chase_style,4321,2026-10-14,Zelle Payment From Maple Leaf Design LLC,338394,3383.94,,28859.45
+chase_2026-10.pdf,chase_style,4321,2026-10-16,Square Inc Deposit 261102 Brightside Cafe,241882,2418.82,,31278.27
+chase_2026-10.pdf,chase_style,4321,2026-10-16,Intuit Quickbooks Online Subscription Card 1234,-25153,-251.53,,31026.74
+chase_2026-10.pdf,chase_style,4321,2026-10-17,Interest Payment,297416,2974.16,,34000.90
+chase_2026-10.pdf,chase_style,4321,2026-10-17,Payroll Northwind Traders PPD ID 9000123456 Direct Deposit,444855,4448.55,,38449.45
+chase_2026-10.pdf,chase_style,4321,2026-10-17,Starbucks Store 01234 New York NY Card 1234,-31795,-317.95,,38131.50
+chase_2026-10.pdf,chase_style,4321,2026-10-18,Rent Payment Harborview Properties Web ID 4400012,-37298,-372.98,,37758.52
+chase_2026-10.pdf,chase_style,4321,2026-10-19,Amazon Mktplace Pmts Amzn.Com/Bill WA Card 1234,-21783,-217.83,,37540.69
+chase_2026-10.pdf,chase_style,4321,2026-10-19,Zelle Payment From Maple Leaf Design LLC,447660,4476.60,,42017.29
+chase_2026-10.pdf,chase_style,4321,2026-10-21,Check 1053,-100201,-1002.01,1053,41015.28
+chase_2026-10.pdf,chase_style,4321,2026-10-22,Stripe Transfer ST-77AB2 Online Sales,431133,4311.33,,45326.61
+chase_2026-10.pdf,chase_style,4321,2026-10-23,Amazon Mktplace Pmts Amzn.Com/Bill WA Card 1234,-2788,-27.88,,45298.73
+chase_2026-10.pdf,chase_style,4321,2026-10-24,Costco Whse 0219 Brooklyn NY Card 1234,-568,-5.68,,45293.05
+chase_2026-10.pdf,chase_style,4321,2026-10-26,ADP Payroll Fees ADP Fees PPD ID 9333006036,-91562,-915.62,,44377.43
+chase_2026-10.pdf,chase_style,4321,2026-10-28,Shell Oil 57442 Brooklyn NY Card 1234,-12274,-122.74,,44254.69
+chase_2026-10.pdf,chase_style,4321,2026-10-31,Starbucks Store 01234 New York NY Card 1234,-45149,-451.49,,43803.20
+chase_2026-12.pdf,chase_style,4321,2026-12-04,Costco Whse 0219 Brooklyn NY Card 1234,-35318,-353.18,,7423.82
+chase_2026-12.pdf,chase_style,4321,2026-12-05,Intuit Quickbooks Online Subscription Card 1234,-69439,-694.39,,6729.43
+chase_2026-12.pdf,chase_style,4321,2026-12-05,Costco Whse 0219 Brooklyn NY Card 1234,-14968,-149.68,,6579.75
+chase_2026-12.pdf,chase_style,4321,2026-12-07,Zelle Payment From Maple Leaf Design LLC,56667,566.67,,7146.42
+chase_2026-12.pdf,chase_style,4321,2026-12-07,Check 1056,-73913,-739.13,1056,6407.29
+chase_2026-12.pdf,chase_style,4321,2026-12-07,Rent Payment Harborview Properties Web ID 4400012,-63903,-639.03,,5768.26
+chase_2026-12.pdf,chase_style,4321,2026-12-10,Rent Payment Harborview Properties Web ID 4400012,-9869,-98.69,,5669.57
+chase_2026-12.pdf,chase_style,4321,2026-12-10,Mobile Deposit Ref Number 4471023,185495,1854.95,,7524.52
+chase_2026-12.pdf,chase_style,4321,2026-12-11,Con Ed Of NY Utility Payment Web ID 1300000000,-51967,-519.67,,7004.85
+chase_2026-12.pdf,chase_style,4321,2026-12-14,Payroll Northwind Traders PPD ID 9000123456 Direct Deposit,342629,3426.29,,10431.14
+chase_2026-12.pdf,chase_style,4321,2026-12-15,Rent Payment Harborview Properties Web ID 4400012,-33954,-339.54,,10091.60
+chase_2026-12.pdf,chase_style,4321,2026-12-15,Stripe Transfer ST-77AB2 Online Sales,392099,3920.99,,14012.59
+chase_2026-12.pdf,chase_style,4321,2026-12-16,Payroll Northwind Traders PPD ID 9000123456 Direct Deposit,389567,3895.67,,17908.26
+chase_2026-12.pdf,chase_style,4321,2026-12-17,Con Ed Of NY Utility Payment Web ID 1300000000,-13775,-137.75,,17770.51
+chase_2026-12.pdf,chase_style,4321,2026-12-18,Intuit Quickbooks Online Subscription Card 1234,-82154,-821.54,,16948.97
+chase_2026-12.pdf,chase_style,4321,2026-12-20,Rent Payment Harborview Properties Web ID 4400012,-12758,-127.58,,16821.39
+chase_2026-12.pdf,chase_style,4321,2026-12-20,Interest Payment,271887,2718.87,,19540.26
+chase_2026-12.pdf,chase_style,4321,2026-12-21,Check 1055,-31793,-317.93,1055,19222.33
+chase_2026-12.pdf,chase_style,4321,2026-12-22,ADP Payroll Fees ADP Fees PPD ID 9333006036,-87569,-875.69,,18346.64
+chase_2026-12.pdf,chase_style,4321,2026-12-27,Interest Payment,441675,4416.75,,22763.39
+chase_2026-12.pdf,chase_style,4321,2026-12-28,Amazon Mktplace Pmts Amzn.Com/Bill WA Card 1234,-15853,-158.53,,22604.86
+chase_2026-12.pdf,chase_style,4321,2026-12-29,Costco Whse 0219 Brooklyn NY Card 1234,-57844,-578.44,,22026.42
+chase_yearend.pdf,chase_style,0001,2026-12-22,Starbucks Store 01234 New York NY Card 1234,-7552,-75.52,,2424.48
+chase_yearend.pdf,chase_style,0001,2026-12-22,Amazon Mktplace Pmts Amzn.Com/Bill WA Card 1234,-94601,-946.01,,1478.47
+chase_yearend.pdf,chase_style,0001,2026-12-22,Intuit Quickbooks Online Subscription Card 1234,-10614,-106.14,,1372.33
+chase_yearend.pdf,chase_style,0001,2026-12-23,Zelle Payment From Maple Leaf Design LLC,405871,4058.71,,5431.04
+chase_yearend.pdf,chase_style,0001,2026-12-24,Zelle Payment To Riverside Landscaping Co,-46902,-469.02,,4962.02
+chase_yearend.pdf,chase_style,0001,2026-12-24,Intuit Quickbooks Online Subscription Card 1234,-55461,-554.61,,4407.41
+chase_yearend.pdf,chase_style,0001,2026-12-26,Con Ed Of NY Utility Payment Web ID 1300000000,-13440,-134.40,,4273.01
+chase_yearend.pdf,chase_style,0001,2026-12-26,Shell Oil 57442 Brooklyn NY Card 1234,-42065,-420.65,,3852.36
+chase_yearend.pdf,chase_style,0001,2026-12-29,Rent Payment Harborview Properties Web ID 4400012,-8979,-89.79,,3762.57
+chase_yearend.pdf,chase_style,0001,2026-12-29,Interest Payment,265713,2657.13,,6419.70
+chase_yearend.pdf,chase_style,0001,2026-12-31,Zelle Payment To Riverside Landscaping Co,-34863,-348.63,,6071.07
+chase_yearend.pdf,chase_style,0001,2027-01-01,Payroll Northwind Traders PPD ID 9000123456 Direct Deposit,374623,3746.23,,9817.30
+chase_yearend.pdf,chase_style,0001,2027-01-04,Rent Payment Harborview Properties Web ID 4400012,-10699,-106.99,,9710.31
+chase_yearend.pdf,chase_style,0001,2027-01-04,Rent Payment Harborview Properties Web ID 4400012,-41658,-416.58,,9293.73
+chase_yearend.pdf,chase_style,0001,2027-01-12,Stripe Transfer ST-77AB2 Online Sales,93567,935.67,,10229.40
+chase_yearend.pdf,chase_style,0001,2027-01-12,Intuit Quickbooks Online Subscription Card 1234,-66155,-661.55,,9567.85
+chase_yearend.pdf,chase_style,0001,2027-01-13,Zelle Payment To Riverside Landscaping Co,-15702,-157.02,,9410.83
+chase_yearend.pdf,chase_style,0001,2027-01-14,ADP Payroll Fees ADP Fees PPD ID 9333006036,-10075,-100.75,,9310.08
+bofa_2026-11.pdf,bofa_style,6543,2026-11-02,Shell Oil 57442 Brooklyn NY Card 1234,-45297,-452.97,,7997.03
+bofa_2026-11.pdf,bofa_style,6543,2026-11-02,Intuit Quickbooks Online Subscription Card 1234,-49575,-495.75,,7501.28
+bofa_2026-11.pdf,bofa_style,6543,2026-11-04,Costco Whse 0219 Brooklyn NY Card 1234,-29452,-294.52,,7206.76
+bofa_2026-11.pdf,bofa_style,6543,2026-11-05,Intuit Quickbooks Online Subscription Card 1234,-51207,-512.07,,6694.69
+bofa_2026-11.pdf,bofa_style,6543,2026-11-06,Check 1062,-110986,-1109.86,1062,5584.83
+bofa_2026-11.pdf,bofa_style,6543,2026-11-07,Rent Payment Harborview Properties Web ID 4400012,-37214,-372.14,,5212.69
+bofa_2026-11.pdf,bofa_style,6543,2026-11-07,Square Inc Deposit 261102 Brightside Cafe,446610,4466.10,,9678.79
+bofa_2026-11.pdf,bofa_style,6543,2026-11-09,Costco Whse 0219 Brooklyn NY Card 1234,-53666,-536.66,,9142.13
+bofa_2026-11.pdf,bofa_style,6543,2026-11-12,ADP Payroll Fees ADP Fees PPD ID 9333006036,-54037,-540.37,,8601.76
+bofa_2026-11.pdf,bofa_style,6543,2026-11-13,Rent Payment Harborview Properties Web ID 4400012,-42024,-420.24,,8181.52
+bofa_2026-11.pdf,bofa_style,6543,2026-11-13,Con Ed Of NY Utility Payment Web ID 1300000000,-32562,-325.62,,7855.90
+bofa_2026-11.pdf,bofa_style,6543,2026-11-14,Square Inc Deposit 261102 Brightside Cafe,68896,688.96,,8544.86
+bofa_2026-11.pdf,bofa_style,6543,2026-11-15,Square Inc Deposit 261102 Brightside Cafe,436154,4361.54,,12906.40
+bofa_2026-11.pdf,bofa_style,6543,2026-11-16,Stripe Transfer ST-77AB2 Online Sales,192453,1924.53,,14830.93
+bofa_2026-11.pdf,bofa_style,6543,2026-11-16,Amazon Mktplace Pmts Amzn.Com/Bill WA Card 1234,-63680,-636.80,,14194.13
+bofa_2026-11.pdf,bofa_style,6543,2026-11-17,Amazon Mktplace Pmts Amzn.Com/Bill WA Card 1234,-48643,-486.43,,13707.70
+bofa_2026-11.pdf,bofa_style,6543,2026-11-17,Zelle Payment From Maple Leaf Design LLC,368708,3687.08,,17394.78
+bofa_2026-11.pdf,bofa_style,6543,2026-11-17,Intuit Quickbooks Online Subscription Card 1234,-26220,-262.20,,17132.58
+bofa_2026-11.pdf,bofa_style,6543,2026-11-21,Starbucks Store 01234 New York NY Card 1234,-15123,-151.23,,16981.35
+bofa_2026-11.pdf,bofa_style,6543,2026-11-23,Con Ed Of NY Utility Payment Web ID 1300000000,-76472,-764.72,,16216.63
+bofa_2026-11.pdf,bofa_style,6543,2026-11-23,Mobile Deposit Ref Number 4471023,202560,2025.60,,18242.23
+bofa_2026-11.pdf,bofa_style,6543,2026-11-24,Rent Payment Harborview Properties Web ID 4400012,-721,-7.21,,18235.02
+bofa_2026-11.pdf,bofa_style,6543,2026-11-26,Monthly Service Fee,-5159,-51.59,,18183.43
+bofa_2026-11.pdf,bofa_style,6543,2026-11-27,Intuit Quickbooks Online Subscription Card 1234,-69496,-694.96,,17488.47
+bofa_2026-11.pdf,bofa_style,6543,2026-11-27,Stripe Transfer ST-77AB2 Online Sales,214535,2145.35,,19633.82
+bofa_2026-11.pdf,bofa_style,6543,2026-11-28,Payroll Northwind Traders PPD ID 9000123456 Direct Deposit,435568,4355.68,,23989.50
+bofa_2026-11.pdf,bofa_style,6543,2026-11-30,Costco Whse 0219 Brooklyn NY Card 1234,-21726,-217.26,,23772.24
+bofa_2026-11.pdf,bofa_style,6543,2026-11-30,Zelle Payment From Maple Leaf Design LLC,314553,3145.53,,26917.77
+wellsfargo_2026-11.pdf,wellsfargo_style,7890,2026-11-02,Amazon Mktplace Pmts Amzn.Com/Bill WA Card 1234,-18812,-188.12,,1012.38
+wellsfargo_2026-11.pdf,wellsfargo_style,7890,2026-11-02,Intuit Quickbooks Online Subscription Card 1234,-45115,-451.15,,561.23
+wellsfargo_2026-11.pdf,wellsfargo_style,7890,2026-11-02,Payroll Northwind Traders PPD ID 9000123456 Direct Deposit,298519,2985.19,,3546.42
+wellsfargo_2026-11.pdf,wellsfargo_style,7890,2026-11-02,Con Ed Of NY Utility Payment Web ID 1300000000,-91493,-914.93,,2631.49
+wellsfargo_2026-11.pdf,wellsfargo_style,7890,2026-11-02,Mobile Deposit Ref Number 4471023,325496,3254.96,,5886.45
+wellsfargo_2026-11.pdf,wellsfargo_style,7890,2026-11-05,Shell Oil 57442 Brooklyn NY Card 1234,-58634,-586.34,,5300.11
+wellsfargo_2026-11.pdf,wellsfargo_style,7890,2026-11-05,Intuit Quickbooks Online Subscription Card 1234,-80821,-808.21,,4491.90
+wellsfargo_2026-11.pdf,wellsfargo_style,7890,2026-11-06,Starbucks Store 01234 New York NY Card 1234,-93609,-936.09,,3555.81
+wellsfargo_2026-11.pdf,wellsfargo_style,7890,2026-11-06,Check 1072,-12945,-129.45,1072,3426.36
+wellsfargo_2026-11.pdf,wellsfargo_style,7890,2026-11-06,Payroll Northwind Traders PPD ID 9000123456 Direct Deposit,403974,4039.74,,7466.10
+wellsfargo_2026-11.pdf,wellsfargo_style,7890,2026-11-08,Intuit Quickbooks Online Subscription Card 1234,-32667,-326.67,,7139.43
+wellsfargo_2026-11.pdf,wellsfargo_style,7890,2026-11-08,Amazon Mktplace Pmts Amzn.Com/Bill WA Card 1234,-63539,-635.39,,6504.04
+wellsfargo_2026-11.pdf,wellsfargo_style,7890,2026-11-08,Interest Payment,105117,1051.17,,7555.21
+wellsfargo_2026-11.pdf,wellsfargo_style,7890,2026-11-10,Rent Payment Harborview Properties Web ID 4400012,-52276,-522.76,,7032.45
+wellsfargo_2026-11.pdf,wellsfargo_style,7890,2026-11-10,Zelle Payment From Maple Leaf Design LLC,354037,3540.37,,10572.82
+wellsfargo_2026-11.pdf,wellsfargo_style,7890,2026-11-13,Payroll Northwind Traders PPD ID 9000123456 Direct Deposit,97398,973.98,,11546.80
+wellsfargo_2026-11.pdf,wellsfargo_style,7890,2026-11-16,Square Inc Deposit 261102 Brightside Cafe,43641,436.41,,11983.21
+wellsfargo_2026-11.pdf,wellsfargo_style,7890,2026-11-17,Check 1073,-19682,-196.82,1073,11786.39
+wellsfargo_2026-11.pdf,wellsfargo_style,7890,2026-11-17,Stripe Transfer ST-77AB2 Online Sales,400176,4001.76,,15788.15
+wellsfargo_2026-11.pdf,wellsfargo_style,7890,2026-11-17,Intuit Quickbooks Online Subscription Card 1234,-46054,-460.54,,15327.61
+wellsfargo_2026-11.pdf,wellsfargo_style,7890,2026-11-18,Con Ed Of NY Utility Payment Web ID 1300000000,-12554,-125.54,,15202.07
+wellsfargo_2026-11.pdf,wellsfargo_style,7890,2026-11-19,Square Inc Deposit 261102 Brightside Cafe,47034,470.34,,15672.41
+wellsfargo_2026-11.pdf,wellsfargo_style,7890,2026-11-19,Intuit Quickbooks Online Subscription Card 1234,-23101,-231.01,,15441.40
+wellsfargo_2026-11.pdf,wellsfargo_style,7890,2026-11-21,Costco Whse 0219 Brooklyn NY Card 1234,-49161,-491.61,,14949.79
+wellsfargo_2026-11.pdf,wellsfargo_style,7890,2026-11-22,Zelle Payment To Riverside Landscaping Co,-57024,-570.24,,14379.55
+wellsfargo_2026-11.pdf,wellsfargo_style,7890,2026-11-22,Con Ed Of NY Utility Payment Web ID 1300000000,-28288,-282.88,,14096.67
+wellsfargo_2026-11.pdf,wellsfargo_style,7890,2026-11-23,Intuit Quickbooks Online Subscription Card 1234,-85458,-854.58,,13242.09
+wellsfargo_2026-11.pdf,wellsfargo_style,7890,2026-11-24,ADP Payroll Fees ADP Fees PPD ID 9333006036,-3572,-35.72,,13206.37
+wellsfargo_2026-11.pdf,wellsfargo_style,7890,2026-11-25,Interest Payment,326656,3266.56,,16472.93
+wellsfargo_2026-11.pdf,wellsfargo_style,7890,2026-11-27,Costco Whse 0219 Brooklyn NY Card 1234,-73735,-737.35,,15735.58
+wellsfargo_2026-11.pdf,wellsfargo_style,7890,2026-11-27,Zelle Payment From Maple Leaf Design LLC,394341,3943.41,,19678.99
+wellsfargo_2026-11.pdf,wellsfargo_style,7890,2026-11-29,Payroll Northwind Traders PPD ID 9000123456 Direct Deposit,50386,503.86,,20182.85
+creditunion_2026-11.pdf,creditunion_generic,4417,2026-11-02,Rent Payment Harborview Properties Web ID 4400012,-2753,-27.53,,614.57
+creditunion_2026-11.pdf,creditunion_generic,4417,2026-11-02,Intuit Quickbooks Online Subscription Card 1234,-52100,-521.00,,93.57
+creditunion_2026-11.pdf,creditunion_generic,4417,2026-11-02,Payroll Northwind Traders PPD ID 9000123456 Direct Deposit,60824,608.24,,701.81
+creditunion_2026-11.pdf,creditunion_generic,4417,2026-11-02,Starbucks Store 01234 New York NY Card 1234,-42538,-425.38,,276.43
+creditunion_2026-11.pdf,creditunion_generic,4417,2026-11-04,Monthly Service Fee,-16734,-167.34,,109.09
+creditunion_2026-11.pdf,creditunion_generic,4417,2026-11-06,Starbucks Store 01234 New York NY Card 1234,-42146,-421.46,,-312.37
+creditunion_2026-11.pdf,creditunion_generic,4417,2026-11-06,Payroll Northwind Traders PPD ID 9000123456 Direct Deposit,69031,690.31,,377.94
+creditunion_2026-11.pdf,creditunion_generic,4417,2026-11-09,Shell Oil 57442 Brooklyn NY Card 1234,-24216,-242.16,,135.78
+creditunion_2026-11.pdf,creditunion_generic,4417,2026-11-10,Con Ed Of NY Utility Payment Web ID 1300000000,-8148,-81.48,,54.30
+creditunion_2026-11.pdf,creditunion_generic,4417,2026-11-14,Costco Whse 0219 Brooklyn NY Card 1234,-50895,-508.95,,-454.65
+creditunion_2026-11.pdf,creditunion_generic,4417,2026-11-23,Square Inc Deposit 261102 Brightside Cafe,71741,717.41,,262.76
+creditunion_2026-11.pdf,creditunion_generic,4417,2026-11-24,Zelle Payment To Riverside Landscaping Co,-35288,-352.88,,-90.12
+creditunion_2026-11.pdf,creditunion_generic,4417,2026-11-25,Monthly Service Fee,-37016,-370.16,,-460.28
+creditunion_2026-11.pdf,creditunion_generic,4417,2026-11-27,Intuit Quickbooks Online Subscription Card 1234,-37290,-372.90,,-833.18
+creditunion_2026-11.pdf,creditunion_generic,4417,2026-11-30,Costco Whse 0219 Brooklyn NY Card 1234,-50621,-506.21,,-1339.39
+creditunion_2026-11.pdf,creditunion_generic,4417,2026-11-30,Check 1082,-57357,-573.57,1082,-1912.96
+case_a_clean_balanced.pdf,chase_style,0101,2026-01-05,SYNTHETIC SAMPLE - Deposit Maple Leaf Design,25000,250.00,,1250.00
+case_a_clean_balanced.pdf,chase_style,0101,2026-01-18,SYNTHETIC SAMPLE - Utility Payment Con Ed,-15000,-150.00,,1100.00
+case_b_mar.pdf,chase_style,0102,2026-03-12,SYNTHETIC SAMPLE - Deposit Brightside Cafe,10000,100.00,,1200.00

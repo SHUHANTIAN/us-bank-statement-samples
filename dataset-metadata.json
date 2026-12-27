@@ -1,0 +1,20 @@
+{
+  "title": "US Bank Statement Synthetic PDFs & QBO/Xero CSV Benchmark",
+  "id": "REPLACE_WITH_YOUR_KAGGLE_USERNAME/us-bank-statement-synthetic-samples",
+  "subtitle": "18 fictional US bank statement PDFs, 0-cent reconciliation truth & QBO/Xero CSV exports",
+  "description": "100% synthetic (fictional) US checking bank statement dataset containing 18 PDFs (Chase-, Bank of America-, Wells Fargo-style, generic credit union text + rasterized scan, and 10 targeted reconciliation fault fixtures), exact integer-cent ground truth (JSON & CSV), reference Excel/QuickBooks Online 3-column CSV/Xero precoded CSV exports, 3 broken CSV import examples, and a stdlib-only verifier script. Safe for CI, OCR/VLM benchmarks, and bookkeeping import tests. Maintained by BalanceXL Team (https://balancexl.com). Free local browser-only CSV checker: https://balancexl.com/tools/qbo-xero-csv-checker",
+  "isPrivate": false,
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "keywords": [
+    "finance",
+    "accounting",
+    "banking",
+    "tabular",
+    "ocr",
+    "synthetic data"
+  ]
+}

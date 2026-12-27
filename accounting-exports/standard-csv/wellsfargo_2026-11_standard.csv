@@ -1,0 +1,33 @@
+﻿Date,Description,Money In,Money Out,Amount,Balance,Page,Source File,Check,Statement Check
+2026-11-02,Amazon Mktplace Pmts Amzn.Com/Bill WA Card 1234,,188.12,-188.12,,1,wellsfargo_2026-11.pdf,OK,PASSED
+2026-11-02,Intuit Quickbooks Online Subscription Card 1234,,451.15,-451.15,,1,wellsfargo_2026-11.pdf,OK,PASSED
+2026-11-02,Payroll Northwind Traders PPD ID 9000123456 Direct Deposit,2985.19,,2985.19,,1,wellsfargo_2026-11.pdf,OK,PASSED
+2026-11-02,Con Ed Of NY Utility Payment Web ID 1300000000,,914.93,-914.93,,1,wellsfargo_2026-11.pdf,OK,PASSED
+2026-11-02,Mobile Deposit Ref Number 4471023,3254.96,,3254.96,5886.45,1,wellsfargo_2026-11.pdf,OK,PASSED
+2026-11-05,Shell Oil 57442 Brooklyn NY Card 1234,,586.34,-586.34,,1,wellsfargo_2026-11.pdf,OK,PASSED
+2026-11-05,Intuit Quickbooks Online Subscription Card 1234,,808.21,-808.21,4491.90,1,wellsfargo_2026-11.pdf,OK,PASSED
+2026-11-06,Starbucks Store 01234 New York NY Card 1234,,936.09,-936.09,,1,wellsfargo_2026-11.pdf,OK,PASSED
+2026-11-06,Check 1072,,129.45,-129.45,,1,wellsfargo_2026-11.pdf,OK,PASSED
+2026-11-06,Payroll Northwind Traders PPD ID 9000123456 Direct Deposit,4039.74,,4039.74,7466.10,1,wellsfargo_2026-11.pdf,OK,PASSED
+2026-11-08,Intuit Quickbooks Online Subscription Card 1234,,326.67,-326.67,,1,wellsfargo_2026-11.pdf,OK,PASSED
+2026-11-08,Amazon Mktplace Pmts Amzn.Com/Bill WA Card 1234,,635.39,-635.39,,1,wellsfargo_2026-11.pdf,OK,PASSED
+2026-11-08,Interest Payment,1051.17,,1051.17,7555.21,1,wellsfargo_2026-11.pdf,OK,PASSED
+2026-11-10,Rent Payment Harborview Properties Web ID 4400012,,522.76,-522.76,,1,wellsfargo_2026-11.pdf,OK,PASSED
+2026-11-10,Zelle Payment From Maple Leaf Design LLC,3540.37,,3540.37,10572.82,1,wellsfargo_2026-11.pdf,OK,PASSED
+2026-11-13,Payroll Northwind Traders PPD ID 9000123456 Direct Deposit,973.98,,973.98,11546.80,1,wellsfargo_2026-11.pdf,OK,PASSED
+2026-11-16,Square Inc Deposit 261102 Brightside Cafe,436.41,,436.41,11983.21,1,wellsfargo_2026-11.pdf,OK,PASSED
+2026-11-17,Check 1073,,196.82,-196.82,,1,wellsfargo_2026-11.pdf,OK,PASSED
+2026-11-17,Stripe Transfer ST-77AB2 Online Sales,4001.76,,4001.76,,1,wellsfargo_2026-11.pdf,OK,PASSED
+2026-11-17,Intuit Quickbooks Online Subscription Card 1234,,460.54,-460.54,15327.61,1,wellsfargo_2026-11.pdf,OK,PASSED
+2026-11-18,Con Ed Of NY Utility Payment Web ID 1300000000,,125.54,-125.54,15202.07,1,wellsfargo_2026-11.pdf,OK,PASSED
+2026-11-19,Square Inc Deposit 261102 Brightside Cafe,470.34,,470.34,,1,wellsfargo_2026-11.pdf,OK,PASSED
+2026-11-19,Intuit Quickbooks Online Subscription Card 1234,,231.01,-231.01,15441.40,1,wellsfargo_2026-11.pdf,OK,PASSED
+2026-11-21,Costco Whse 0219 Brooklyn NY Card 1234,,491.61,-491.61,14949.79,1,wellsfargo_2026-11.pdf,OK,PASSED
+2026-11-22,Zelle Payment To Riverside Landscaping Co,,570.24,-570.24,,2,wellsfargo_2026-11.pdf,OK,PASSED
+2026-11-22,Con Ed Of NY Utility Payment Web ID 1300000000,,282.88,-282.88,14096.67,2,wellsfargo_2026-11.pdf,OK,PASSED
+2026-11-23,Intuit Quickbooks Online Subscription Card 1234,,854.58,-854.58,13242.09,2,wellsfargo_2026-11.pdf,OK,PASSED
+2026-11-24,ADP Payroll Fees ADP Fees PPD ID 9333006036,,35.72,-35.72,13206.37,2,wellsfargo_2026-11.pdf,OK,PASSED
+2026-11-25,Interest Payment,3266.56,,3266.56,16472.93,2,wellsfargo_2026-11.pdf,OK,PASSED
+2026-11-27,Costco Whse 0219 Brooklyn NY Card 1234,,737.35,-737.35,,2,wellsfargo_2026-11.pdf,OK,PASSED
+2026-11-27,Zelle Payment From Maple Leaf Design LLC,3943.41,,3943.41,19678.99,2,wellsfargo_2026-11.pdf,OK,PASSED
+2026-11-29,Payroll Northwind Traders PPD ID 9000123456 Direct Deposit,503.86,,503.86,20182.85,2,wellsfargo_2026-11.pdf,OK,PASSED

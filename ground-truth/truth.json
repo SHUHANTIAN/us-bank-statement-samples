@@ -1,0 +1,1974 @@
+{
+  "dataset": "us-bank-statement-samples",
+  "version": "1.0.0",
+  "synthetic": true,
+  "license": "CC-BY-4.0",
+  "author": "BalanceXL Team",
+  "homepage": "https://balancexl.com",
+  "tolerance_cents": 0,
+  "currency": "USD",
+  "expected_continuity_gaps": [
+    {
+      "continuity_group": "chase_4321",
+      "from_file": "chase_2026-10.pdf",
+      "to_file": "chase_2026-12.pdf",
+      "gap_start": "2026-11-01",
+      "gap_end": "2026-11-30"
+    },
+    {
+      "continuity_group": "bench_b",
+      "from_file": "case_b_jan.pdf",
+      "to_file": "case_b_mar.pdf",
+      "gap_start": "2026-02-01",
+      "gap_end": "2026-02-28"
+    }
+  ],
+  "statements": [
+    {
+      "file": "chase_2026-09.pdf",
+      "path": "pdfs/chase_2026-09.pdf",
+      "bank_style": "chase_style",
+      "category": "multi_month_batch",
+      "scanned": false,
+      "pages": 1,
+      "period_start": "2026-09-01",
+      "period_end": "2026-09-30",
+      "account_last4": "4321",
+      "opening_cents": 512345,
+      "printed_closing_cents": 2731675,
+      "computed_closing_cents": 2731675,
+      "expected_diff_cents": 0,
+      "expected_status": "passed",
+      "expected_failure_mode": "none",
+      "continuity_group": "chase_4321",
+      "notes": "Clean synthetic Chase-style checking statement (month 1 of gap batch).",
+      "transactions": [
+        {
+          "date": "2026-09-02",
+          "description": "Payroll Northwind Traders PPD ID 9000123456 Direct Deposit",
+          "amount_cents": 47432,
+          "check_number": null,
+          "printed_balance_cents": 559777
+        },
+        {
+          "date": "2026-09-04",
+          "description": "Con Ed Of NY Utility Payment Web ID 1300000000",
+          "amount_cents": -72605,
+          "check_number": null,
+          "printed_balance_cents": 487172
+        },
+        {
+          "date": "2026-09-06",
+          "description": "Interest Payment",
+          "amount_cents": 444486,
+          "check_number": null,
+          "printed_balance_cents": 931658
+        },
+        {
+          "date": "2026-09-08",
+          "description": "Stripe Transfer ST-77AB2 Online Sales",
+          "amount_cents": 441219,
+          "check_number": null,
+          "printed_balance_cents": 1372877
+        },
+        {
+          "date": "2026-09-11",
+          "description": "Check 1055",
+          "amount_cents": -29550,
+          "check_number": "1055",
+          "printed_balance_cents": 1343327
+        },
+        {
+          "date": "2026-09-12",
+          "description": "Intuit Quickbooks Online Subscription Card 1234",
+          "amount_cents": -68392,
+          "check_number": null,
+          "printed_balance_cents": 1274935
+        },
+        {
+          "date": "2026-09-12",
+          "description": "Zelle Payment From Maple Leaf Design LLC",
+          "amount_cents": 194370,
+          "check_number": null,
+          "printed_balance_cents": 1469305
+        },
+        {
+          "date": "2026-09-14",
+          "description": "Interest Payment",
+          "amount_cents": 28855,
+          "check_number": null,
+          "printed_balance_cents": 1498160
+        },
+        {
+          "date": "2026-09-14",
+          "description": "Costco Whse 0219 Brooklyn NY Card 1234",
+          "amount_cents": -9923,
+          "check_number": null,
+          "printed_balance_cents": 1488237
+        },
+        {
+          "date": "2026-09-15",
+          "description": "Check 1053",
+          "amount_cents": -37294,
+          "check_number": "1053",
+          "printed_balance_cents": 1450943
+        },
+        {
+          "date": "2026-09-15",
+          "description": "Check 1054",
+          "amount_cents": -60149,
+          "check_number": "1054",
+          "printed_balance_cents": 1390794
+        },
+        {
+          "date": "2026-09-16",
+          "description": "Rent Payment Harborview Properties Web ID 4400012",
+          "amount_cents": -61383,
+          "check_number": null,
+          "printed_balance_cents": 1329411
+        },
+        {
+          "date": "2026-09-18",
+          "description": "Rent Payment Harborview Properties Web ID 4400012",
+          "amount_cents": -67446,
+          "check_number": null,
+          "printed_balance_cents": 1261965
+        },
+        {
+          "date": "2026-09-18",
+          "description": "Stripe Transfer ST-77AB2 Online Sales",
+          "amount_cents": 56817,
+          "check_number": null,
+          "printed_balance_cents": 1318782
+        },
+        {
+          "date": "2026-09-18",
+          "description": "Square Inc Deposit 261102 Brightside Cafe",
+          "amount_cents": 403723,
+          "check_number": null,
+          "printed_balance_cents": 1722505
+        },
+        {
+          "date": "2026-09-22",
+          "description": "ADP Payroll Fees ADP Fees PPD ID 9333006036",
+          "amount_cents": -58885,
+          "check_number": null,
+          "printed_balance_cents": 1663620
+        },
+        {
+          "date": "2026-09-22",
+          "description": "Payroll Northwind Traders PPD ID 9000123456 Direct Deposit",
+          "amount_cents": 227701,
+          "check_number": null,
+          "printed_balance_cents": 1891321
+        },
+        {
+          "date": "2026-09-22",
+          "description": "Amazon Mktplace Pmts Amzn.Com/Bill WA Card 1234",
+          "amount_cents": -82024,
+          "check_number": null,
+          "printed_balance_cents": 1809297
+        },
+        {
+          "date": "2026-09-22",
+          "description": "Interest Payment",
+          "amount_cents": 22408,
+          "check_number": null,
+          "printed_balance_cents": 1831705
+        },
+        {
+          "date": "2026-09-22",
+          "description": "Mobile Deposit Ref Number 4471023",
+          "amount_cents": 373846,
+          "check_number": null,
+          "printed_balance_cents": 2205551
+        },
+        {
+          "date": "2026-09-24",
+          "description": "Square Inc Deposit 261102 Brightside Cafe",
+          "amount_cents": 417405,
+          "check_number": null,
+          "printed_balance_cents": 2622956
+        },
+        {
+          "date": "2026-09-24",
+          "description": "Payroll Northwind Traders PPD ID 9000123456 Direct Deposit",
+          "amount_cents": 51401,
+          "check_number": null,
+          "printed_balance_cents": 2674357
+        },
+        {
+          "date": "2026-09-26",
+          "description": "Mobile Deposit Ref Number 4471023",
+          "amount_cents": 76519,
+          "check_number": null,
+          "printed_balance_cents": 2750876
+        },
+        {
+          "date": "2026-09-27",
+          "description": "Rent Payment Harborview Properties Web ID 4400012",
+          "amount_cents": -25042,
+          "check_number": null,
+          "printed_balance_cents": 2725834
+        },
+        {
+          "date": "2026-09-28",
+          "description": "Check 1052",
+          "amount_cents": -29930,
+          "check_number": "1052",
+          "printed_balance_cents": 2695904
+        },
+        {
+          "date": "2026-09-30",
+          "description": "Payroll Northwind Traders PPD ID 9000123456 Direct Deposit",
+          "amount_cents": 35771,
+          "check_number": null,
+          "printed_balance_cents": 2731675
+        }
+      ]
+    },
+    {
+      "file": "chase_2026-10.pdf",
+      "path": "pdfs/chase_2026-10.pdf",
+      "bank_style": "chase_style",
+      "category": "multi_month_batch",
+      "scanned": false,
+      "pages": 1,
+      "period_start": "2026-10-01",
+      "period_end": "2026-10-31",
+      "account_last4": "4321",
+      "opening_cents": 2731675,
+      "printed_closing_cents": 4380320,
+      "computed_closing_cents": 4380320,
+      "expected_diff_cents": 0,
+      "expected_status": "passed",
+      "expected_failure_mode": "none",
+      "continuity_group": "chase_4321",
+      "notes": "Clean consecutive statement; opening matches Sep closing; Nov intentionally missing after this.",
+      "transactions": [
+        {
+          "date": "2026-10-02",
+          "description": "Monthly Service Fee",
+          "amount_cents": -4637,
+          "check_number": null,
+          "printed_balance_cents": 2727038
+        },
+        {
+          "date": "2026-10-02",
+          "description": "Zelle Payment From Maple Leaf Design LLC",
+          "amount_cents": 243998,
+          "check_number": null,
+          "printed_balance_cents": 2971036
+        },
+        {
+          "date": "2026-10-02",
+          "description": "ADP Payroll Fees ADP Fees PPD ID 9333006036",
+          "amount_cents": -87983,
+          "check_number": null,
+          "printed_balance_cents": 2883053
+        },
+        {
+          "date": "2026-10-03",
+          "description": "Zelle Payment To Riverside Landscaping Co",
+          "amount_cents": -67658,
+          "check_number": null,
+          "printed_balance_cents": 2815395
+        },
+        {
+          "date": "2026-10-03",
+          "description": "Amazon Mktplace Pmts Amzn.Com/Bill WA Card 1234",
+          "amount_cents": -79264,
+          "check_number": null,
+          "printed_balance_cents": 2736131
+        },
+        {
+          "date": "2026-10-04",
+          "description": "ADP Payroll Fees ADP Fees PPD ID 9333006036",
+          "amount_cents": -87328,
+          "check_number": null,
+          "printed_balance_cents": 2648803
+        },
+        {
+          "date": "2026-10-05",
+          "description": "Mobile Deposit Ref Number 4471023",
+          "amount_cents": 195758,
+          "check_number": null,
+          "printed_balance_cents": 2844561
+        },
+        {
+          "date": "2026-10-05",
+          "description": "Starbucks Store 01234 New York NY Card 1234",
+          "amount_cents": -66357,
+          "check_number": null,
+          "printed_balance_cents": 2778204
+        },
+        {
+          "date": "2026-10-06",
+          "description": "Intuit Quickbooks Online Subscription Card 1234",
+          "amount_cents": -44872,
+          "check_number": null,
+          "printed_balance_cents": 2733332
+        },
+        {
+          "date": "2026-10-09",
+          "description": "Costco Whse 0219 Brooklyn NY Card 1234",
+          "amount_cents": -32797,
+          "check_number": null,
+          "printed_balance_cents": 2700535
+        },
+        {
+          "date": "2026-10-13",
+          "description": "Mobile Deposit Ref Number 4471023",
+          "amount_cents": 25693,
+          "check_number": null,
+          "printed_balance_cents": 2726228
+        },
+        {
+          "date": "2026-10-13",
+          "description": "ADP Payroll Fees ADP Fees PPD ID 9333006036",
+          "amount_cents": -50890,
+          "check_number": null,
+          "printed_balance_cents": 2675338
+        },
+        {
+          "date": "2026-10-13",
+          "description": "Starbucks Store 01234 New York NY Card 1234",
+          "amount_cents": -65887,
+          "check_number": null,
+          "printed_balance_cents": 2609451
+        },
+        {
+          "date": "2026-10-14",
+          "description": "Rent Payment Harborview Properties Web ID 4400012",
+          "amount_cents": -61900,
+          "check_number": null,
+          "printed_balance_cents": 2547551
+        },
+        {
+          "date": "2026-10-14",
+          "description": "Zelle Payment From Maple Leaf Design LLC",
+          "amount_cents": 338394,
+          "check_number": null,
+          "printed_balance_cents": 2885945
+        },
+        {
+          "date": "2026-10-16",
+          "description": "Square Inc Deposit 261102 Brightside Cafe",
+          "amount_cents": 241882,
+          "check_number": null,
+          "printed_balance_cents": 3127827
+        },
+        {
+          "date": "2026-10-16",
+          "description": "Intuit Quickbooks Online Subscription Card 1234",
+          "amount_cents": -25153,
+          "check_number": null,
+          "printed_balance_cents": 3102674
+        },
+        {
+          "date": "2026-10-17",
+          "description": "Interest Payment",
+          "amount_cents": 297416,
+          "check_number": null,
+          "printed_balance_cents": 3400090
+        },
+        {
+          "date": "2026-10-17",
+          "description": "Payroll Northwind Traders PPD ID 9000123456 Direct Deposit",
+          "amount_cents": 444855,
+          "check_number": null,
+          "printed_balance_cents": 3844945
+        },
+        {
+          "date": "2026-10-17",
+          "description": "Starbucks Store 01234 New York NY Card 1234",
+          "amount_cents": -31795,
+          "check_number": null,
+          "printed_balance_cents": 3813150
+        },
+        {
+          "date": "2026-10-18",
+          "description": "Rent Payment Harborview Properties Web ID 4400012",
+          "amount_cents": -37298,
+          "check_number": null,
+          "printed_balance_cents": 3775852
+        },
+        {
+          "date": "2026-10-19",
+          "description": "Amazon Mktplace Pmts Amzn.Com/Bill WA Card 1234",
+          "amount_cents": -21783,
+          "check_number": null,
+          "printed_balance_cents": 3754069
+        },
+        {
+          "date": "2026-10-19",
+          "description": "Zelle Payment From Maple Leaf Design LLC",
+          "amount_cents": 447660,
+          "check_number": null,
+          "printed_balance_cents": 4201729
+        },
+        {
+          "date": "2026-10-21",
+          "description": "Check 1053",
+          "amount_cents": -100201,
+          "check_number": "1053",
+          "printed_balance_cents": 4101528
+        },
+        {
+          "date": "2026-10-22",
+          "description": "Stripe Transfer ST-77AB2 Online Sales",
+          "amount_cents": 431133,
+          "check_number": null,
+          "printed_balance_cents": 4532661
+        },
+        {
+          "date": "2026-10-23",
+          "description": "Amazon Mktplace Pmts Amzn.Com/Bill WA Card 1234",
+          "amount_cents": -2788,
+          "check_number": null,
+          "printed_balance_cents": 4529873
+        },
+        {
+          "date": "2026-10-24",
+          "description": "Costco Whse 0219 Brooklyn NY Card 1234",
+          "amount_cents": -568,
+          "check_number": null,
+          "printed_balance_cents": 4529305
+        },
+        {
+          "date": "2026-10-26",
+          "description": "ADP Payroll Fees ADP Fees PPD ID 9333006036",
+          "amount_cents": -91562,
+          "check_number": null,
+          "printed_balance_cents": 4437743
+        },
+        {
+          "date": "2026-10-28",
+          "description": "Shell Oil 57442 Brooklyn NY Card 1234",
+          "amount_cents": -12274,
+          "check_number": null,
+          "printed_balance_cents": 4425469
+        },
+        {
+          "date": "2026-10-31",
+          "description": "Starbucks Store 01234 New York NY Card 1234",
+          "amount_cents": -45149,
+          "check_number": null,
+          "printed_balance_cents": 4380320
+        }
+      ]
+    },
+    {
+      "file": "chase_2026-12.pdf",
+      "path": "pdfs/chase_2026-12.pdf",
+      "bank_style": "chase_style",
+      "category": "multi_month_batch",
+      "scanned": false,
+      "pages": 1,
+      "period_start": "2026-12-01",
+      "period_end": "2026-12-31",
+      "account_last4": "4321",
+      "opening_cents": 777700,
+      "printed_closing_cents": 2202642,
+      "computed_closing_cents": 2202642,
+      "expected_diff_cents": 0,
+      "expected_status": "passed",
+      "expected_failure_mode": "none",
+      "continuity_group": "chase_4321",
+      "notes": "Clean statement; creates intentional 2026-11-01 to 2026-11-30 gap and balance jump after Oct.",
+      "transactions": [
+        {
+          "date": "2026-12-04",
+          "description": "Costco Whse 0219 Brooklyn NY Card 1234",
+          "amount_cents": -35318,
+          "check_number": null,
+          "printed_balance_cents": 742382
+        },
+        {
+          "date": "2026-12-05",
+          "description": "Intuit Quickbooks Online Subscription Card 1234",
+          "amount_cents": -69439,
+          "check_number": null,
+          "printed_balance_cents": 672943
+        },
+        {
+          "date": "2026-12-05",
+          "description": "Costco Whse 0219 Brooklyn NY Card 1234",
+          "amount_cents": -14968,
+          "check_number": null,
+          "printed_balance_cents": 657975
+        },
+        {
+          "date": "2026-12-07",
+          "description": "Zelle Payment From Maple Leaf Design LLC",
+          "amount_cents": 56667,
+          "check_number": null,
+          "printed_balance_cents": 714642
+        },
+        {
+          "date": "2026-12-07",
+          "description": "Check 1056",
+          "amount_cents": -73913,
+          "check_number": "1056",
+          "printed_balance_cents": 640729
+        },
+        {
+          "date": "2026-12-07",
+          "description": "Rent Payment Harborview Properties Web ID 4400012",
+          "amount_cents": -63903,
+          "check_number": null,
+          "printed_balance_cents": 576826
+        },
+        {
+          "date": "2026-12-10",
+          "description": "Rent Payment Harborview Properties Web ID 4400012",
+          "amount_cents": -9869,
+          "check_number": null,
+          "printed_balance_cents": 566957
+        },
+        {
+          "date": "2026-12-10",
+          "description": "Mobile Deposit Ref Number 4471023",
+          "amount_cents": 185495,
+          "check_number": null,
+          "printed_balance_cents": 752452
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Con Ed Of NY Utility Payment Web ID 1300000000",
+          "amount_cents": -51967,
+          "check_number": null,
+          "printed_balance_cents": 700485
+        },
+        {
+          "date": "2026-12-14",
+          "description": "Payroll Northwind Traders PPD ID 9000123456 Direct Deposit",
+          "amount_cents": 342629,
+          "check_number": null,
+          "printed_balance_cents": 1043114
+        },
+        {
+          "date": "2026-12-15",
+          "description": "Rent Payment Harborview Properties Web ID 4400012",
+          "amount_cents": -33954,
+          "check_number": null,
+          "printed_balance_cents": 1009160
+        },
+        {
+          "date": "2026-12-15",
+          "description": "Stripe Transfer ST-77AB2 Online Sales",
+          "amount_cents": 392099,
+          "check_number": null,
+          "printed_balance_cents": 1401259
+        },
+        {
+          "date": "2026-12-16",
+          "description": "Payroll Northwind Traders PPD ID 9000123456 Direct Deposit",
+          "amount_cents": 389567,
+          "check_number": null,
+          "printed_balance_cents": 1790826
+        },
+        {
+          "date": "2026-12-17",
+          "description": "Con Ed Of NY Utility Payment Web ID 1300000000",
+          "amount_cents": -13775,
+          "check_number": null,
+          "printed_balance_cents": 1777051
+        },
+        {
+          "date": "2026-12-18",
+          "description": "Intuit Quickbooks Online Subscription Card 1234",
+          "amount_cents": -82154,
+          "check_number": null,
+          "printed_balance_cents": 1694897
+        },
+        {
+          "date": "2026-12-20",
+          "description": "Rent Payment Harborview Properties Web ID 4400012",
+          "amount_cents": -12758,
+          "check_number": null,
+          "printed_balance_cents": 1682139
+        },
+        {
+          "date": "2026-12-20",
+          "description": "Interest Payment",
+          "amount_cents": 271887,
+          "check_number": null,
+          "printed_balance_cents": 1954026
+        },
+        {
+          "date": "2026-12-21",
+          "description": "Check 1055",
+          "amount_cents": -31793,
+          "check_number": "1055",
+          "printed_balance_cents": 1922233
+        },
+        {
+          "date": "2026-12-22",
+          "description": "ADP Payroll Fees ADP Fees PPD ID 9333006036",
+          "amount_cents": -87569,
+          "check_number": null,
+          "printed_balance_cents": 1834664
+        },
+        {
+          "date": "2026-12-27",
+          "description": "Interest Payment",
+          "amount_cents": 441675,
+          "check_number": null,
+          "printed_balance_cents": 2276339
+        },
+        {
+          "date": "2026-12-28",
+          "description": "Amazon Mktplace Pmts Amzn.Com/Bill WA Card 1234",
+          "amount_cents": -15853,
+          "check_number": null,
+          "printed_balance_cents": 2260486
+        },
+        {
+          "date": "2026-12-29",
+          "description": "Costco Whse 0219 Brooklyn NY Card 1234",
+          "amount_cents": -57844,
+          "check_number": null,
+          "printed_balance_cents": 2202642
+        }
+      ]
+    },
+    {
+      "file": "chase_yearend.pdf",
+      "path": "pdfs/chase_yearend.pdf",
+      "bank_style": "chase_style",
+      "category": "date_rollover",
+      "scanned": false,
+      "pages": 1,
+      "period_start": "2026-12-16",
+      "period_end": "2027-01-15",
+      "account_last4": "0001",
+      "opening_cents": 250000,
+      "printed_closing_cents": 931008,
+      "computed_closing_cents": 931008,
+      "expected_diff_cents": 0,
+      "expected_status": "passed",
+      "expected_failure_mode": "none",
+      "continuity_group": "chase_0001",
+      "notes": "Cross-year period (Dec 16, 2026 to Jan 15, 2027) with MM/DD dates testing year-inference.",
+      "transactions": [
+        {
+          "date": "2026-12-22",
+          "description": "Starbucks Store 01234 New York NY Card 1234",
+          "amount_cents": -7552,
+          "check_number": null,
+          "printed_balance_cents": 242448
+        },
+        {
+          "date": "2026-12-22",
+          "description": "Amazon Mktplace Pmts Amzn.Com/Bill WA Card 1234",
+          "amount_cents": -94601,
+          "check_number": null,
+          "printed_balance_cents": 147847
+        },
+        {
+          "date": "2026-12-22",
+          "description": "Intuit Quickbooks Online Subscription Card 1234",
+          "amount_cents": -10614,
+          "check_number": null,
+          "printed_balance_cents": 137233
+        },
+        {
+          "date": "2026-12-23",
+          "description": "Zelle Payment From Maple Leaf Design LLC",
+          "amount_cents": 405871,
+          "check_number": null,
+          "printed_balance_cents": 543104
+        },
+        {
+          "date": "2026-12-24",
+          "description": "Zelle Payment To Riverside Landscaping Co",
+          "amount_cents": -46902,
+          "check_number": null,
+          "printed_balance_cents": 496202
+        },
+        {
+          "date": "2026-12-24",
+          "description": "Intuit Quickbooks Online Subscription Card 1234",
+          "amount_cents": -55461,
+          "check_number": null,
+          "printed_balance_cents": 440741
+        },
+        {
+          "date": "2026-12-26",
+          "description": "Con Ed Of NY Utility Payment Web ID 1300000000",
+          "amount_cents": -13440,
+          "check_number": null,
+          "printed_balance_cents": 427301
+        },
+        {
+          "date": "2026-12-26",
+          "description": "Shell Oil 57442 Brooklyn NY Card 1234",
+          "amount_cents": -42065,
+          "check_number": null,
+          "printed_balance_cents": 385236
+        },
+        {
+          "date": "2026-12-29",
+          "description": "Rent Payment Harborview Properties Web ID 4400012",
+          "amount_cents": -8979,
+          "check_number": null,
+          "printed_balance_cents": 376257
+        },
+        {
+          "date": "2026-12-29",
+          "description": "Interest Payment",
+          "amount_cents": 265713,
+          "check_number": null,
+          "printed_balance_cents": 641970
+        },
+        {
+          "date": "2026-12-31",
+          "description": "Zelle Payment To Riverside Landscaping Co",
+          "amount_cents": -34863,
+          "check_number": null,
+          "printed_balance_cents": 607107
+        },
+        {
+          "date": "2027-01-01",
+          "description": "Payroll Northwind Traders PPD ID 9000123456 Direct Deposit",
+          "amount_cents": 374623,
+          "check_number": null,
+          "printed_balance_cents": 981730
+        },
+        {
+          "date": "2027-01-04",
+          "description": "Rent Payment Harborview Properties Web ID 4400012",
+          "amount_cents": -10699,
+          "check_number": null,
+          "printed_balance_cents": 971031
+        },
+        {
+          "date": "2027-01-04",
+          "description": "Rent Payment Harborview Properties Web ID 4400012",
+          "amount_cents": -41658,
+          "check_number": null,
+          "printed_balance_cents": 929373
+        },
+        {
+          "date": "2027-01-12",
+          "description": "Stripe Transfer ST-77AB2 Online Sales",
+          "amount_cents": 93567,
+          "check_number": null,
+          "printed_balance_cents": 1022940
+        },
+        {
+          "date": "2027-01-12",
+          "description": "Intuit Quickbooks Online Subscription Card 1234",
+          "amount_cents": -66155,
+          "check_number": null,
+          "printed_balance_cents": 956785
+        },
+        {
+          "date": "2027-01-13",
+          "description": "Zelle Payment To Riverside Landscaping Co",
+          "amount_cents": -15702,
+          "check_number": null,
+          "printed_balance_cents": 941083
+        },
+        {
+          "date": "2027-01-14",
+          "description": "ADP Payroll Fees ADP Fees PPD ID 9333006036",
+          "amount_cents": -10075,
+          "check_number": null,
+          "printed_balance_cents": 931008
+        }
+      ]
+    },
+    {
+      "file": "bofa_2026-11.pdf",
+      "path": "pdfs/bofa_2026-11.pdf",
+      "bank_style": "bofa_style",
+      "category": "multi_bank",
+      "scanned": false,
+      "pages": 2,
+      "period_start": "2026-11-01",
+      "period_end": "2026-11-30",
+      "account_last4": "6543",
+      "opening_cents": 845000,
+      "printed_closing_cents": 2691777,
+      "computed_closing_cents": 2691777,
+      "expected_diff_cents": 0,
+      "expected_status": "passed",
+      "expected_failure_mode": "none",
+      "continuity_group": "bofa_6543",
+      "notes": "Bank of America-style section totals (deposits, withdrawals, checks) + 2-column daily ledger balances.",
+      "transactions": [
+        {
+          "date": "2026-11-02",
+          "description": "Shell Oil 57442 Brooklyn NY Card 1234",
+          "amount_cents": -45297,
+          "check_number": null,
+          "printed_balance_cents": 799703
+        },
+        {
+          "date": "2026-11-02",
+          "description": "Intuit Quickbooks Online Subscription Card 1234",
+          "amount_cents": -49575,
+          "check_number": null,
+          "printed_balance_cents": 750128
+        },
+        {
+          "date": "2026-11-04",
+          "description": "Costco Whse 0219 Brooklyn NY Card 1234",
+          "amount_cents": -29452,
+          "check_number": null,
+          "printed_balance_cents": 720676
+        },
+        {
+          "date": "2026-11-05",
+          "description": "Intuit Quickbooks Online Subscription Card 1234",
+          "amount_cents": -51207,
+          "check_number": null,
+          "printed_balance_cents": 669469
+        },
+        {
+          "date": "2026-11-06",
+          "description": "Check 1062",
+          "amount_cents": -110986,
+          "check_number": "1062",
+          "printed_balance_cents": 558483
+        },
+        {
+          "date": "2026-11-07",
+          "description": "Rent Payment Harborview Properties Web ID 4400012",
+          "amount_cents": -37214,
+          "check_number": null,
+          "printed_balance_cents": 521269
+        },
+        {
+          "date": "2026-11-07",
+          "description": "Square Inc Deposit 261102 Brightside Cafe",
+          "amount_cents": 446610,
+          "check_number": null,
+          "printed_balance_cents": 967879
+        },
+        {
+          "date": "2026-11-09",
+          "description": "Costco Whse 0219 Brooklyn NY Card 1234",
+          "amount_cents": -53666,
+          "check_number": null,
+          "printed_balance_cents": 914213
+        },
+        {
+          "date": "2026-11-12",
+          "description": "ADP Payroll Fees ADP Fees PPD ID 9333006036",
+          "amount_cents": -54037,
+          "check_number": null,
+          "printed_balance_cents": 860176
+        },
+        {
+          "date": "2026-11-13",
+          "description": "Rent Payment Harborview Properties Web ID 4400012",
+          "amount_cents": -42024,
+          "check_number": null,
+          "printed_balance_cents": 818152
+        },
+        {
+          "date": "2026-11-13",
+          "description": "Con Ed Of NY Utility Payment Web ID 1300000000",
+          "amount_cents": -32562,
+          "check_number": null,
+          "printed_balance_cents": 785590
+        },
+        {
+          "date": "2026-11-14",
+          "description": "Square Inc Deposit 261102 Brightside Cafe",
+          "amount_cents": 68896,
+          "check_number": null,
+          "printed_balance_cents": 854486
+        },
+        {
+          "date": "2026-11-15",
+          "description": "Square Inc Deposit 261102 Brightside Cafe",
+          "amount_cents": 436154,
+          "check_number": null,
+          "printed_balance_cents": 1290640
+        },
+        {
+          "date": "2026-11-16",
+          "description": "Stripe Transfer ST-77AB2 Online Sales",
+          "amount_cents": 192453,
+          "check_number": null,
+          "printed_balance_cents": 1483093
+        },
+        {
+          "date": "2026-11-16",
+          "description": "Amazon Mktplace Pmts Amzn.Com/Bill WA Card 1234",
+          "amount_cents": -63680,
+          "check_number": null,
+          "printed_balance_cents": 1419413
+        },
+        {
+          "date": "2026-11-17",
+          "description": "Amazon Mktplace Pmts Amzn.Com/Bill WA Card 1234",
+          "amount_cents": -48643,
+          "check_number": null,
+          "printed_balance_cents": 1370770
+        },
+        {
+          "date": "2026-11-17",
+          "description": "Zelle Payment From Maple Leaf Design LLC",
+          "amount_cents": 368708,
+          "check_number": null,
+          "printed_balance_cents": 1739478
+        },
+        {
+          "date": "2026-11-17",
+          "description": "Intuit Quickbooks Online Subscription Card 1234",
+          "amount_cents": -26220,
+          "check_number": null,
+          "printed_balance_cents": 1713258
+        },
+        {
+          "date": "2026-11-21",
+          "description": "Starbucks Store 01234 New York NY Card 1234",
+          "amount_cents": -15123,
+          "check_number": null,
+          "printed_balance_cents": 1698135
+        },
+        {
+          "date": "2026-11-23",
+          "description": "Con Ed Of NY Utility Payment Web ID 1300000000",
+          "amount_cents": -76472,
+          "check_number": null,
+          "printed_balance_cents": 1621663
+        },
+        {
+          "date": "2026-11-23",
+          "description": "Mobile Deposit Ref Number 4471023",
+          "amount_cents": 202560,
+          "check_number": null,
+          "printed_balance_cents": 1824223
+        },
+        {
+          "date": "2026-11-24",
+          "description": "Rent Payment Harborview Properties Web ID 4400012",
+          "amount_cents": -721,
+          "check_number": null,
+          "printed_balance_cents": 1823502
+        },
+        {
+          "date": "2026-11-26",
+          "description": "Monthly Service Fee",
+          "amount_cents": -5159,
+          "check_number": null,
+          "printed_balance_cents": 1818343
+        },
+        {
+          "date": "2026-11-27",
+          "description": "Intuit Quickbooks Online Subscription Card 1234",
+          "amount_cents": -69496,
+          "check_number": null,
+          "printed_balance_cents": 1748847
+        },
+        {
+          "date": "2026-11-27",
+          "description": "Stripe Transfer ST-77AB2 Online Sales",
+          "amount_cents": 214535,
+          "check_number": null,
+          "printed_balance_cents": 1963382
+        },
+        {
+          "date": "2026-11-28",
+          "description": "Payroll Northwind Traders PPD ID 9000123456 Direct Deposit",
+          "amount_cents": 435568,
+          "check_number": null,
+          "printed_balance_cents": 2398950
+        },
+        {
+          "date": "2026-11-30",
+          "description": "Costco Whse 0219 Brooklyn NY Card 1234",
+          "amount_cents": -21726,
+          "check_number": null,
+          "printed_balance_cents": 2377224
+        },
+        {
+          "date": "2026-11-30",
+          "description": "Zelle Payment From Maple Leaf Design LLC",
+          "amount_cents": 314553,
+          "check_number": null,
+          "printed_balance_cents": 2691777
+        }
+      ]
+    },
+    {
+      "file": "wellsfargo_2026-11.pdf",
+      "path": "pdfs/wellsfargo_2026-11.pdf",
+      "bank_style": "wellsfargo_style",
+      "category": "multi_bank",
+      "scanned": false,
+      "pages": 2,
+      "period_start": "2026-11-01",
+      "period_end": "2026-11-30",
+      "account_last4": "7890",
+      "opening_cents": 120050,
+      "printed_closing_cents": 2018285,
+      "computed_closing_cents": 2018285,
+      "expected_diff_cents": 0,
+      "expected_status": "passed",
+      "expected_failure_mode": "none",
+      "continuity_group": "wf_7890",
+      "notes": "Wells Fargo-style unsigned split Deposits/Withdrawals columns + Ending daily balance.",
+      "transactions": [
+        {
+          "date": "2026-11-02",
+          "description": "Amazon Mktplace Pmts Amzn.Com/Bill WA Card 1234",
+          "amount_cents": -18812,
+          "check_number": null,
+          "printed_balance_cents": 101238
+        },
+        {
+          "date": "2026-11-02",
+          "description": "Intuit Quickbooks Online Subscription Card 1234",
+          "amount_cents": -45115,
+          "check_number": null,
+          "printed_balance_cents": 56123
+        },
+        {
+          "date": "2026-11-02",
+          "description": "Payroll Northwind Traders PPD ID 9000123456 Direct Deposit",
+          "amount_cents": 298519,
+          "check_number": null,
+          "printed_balance_cents": 354642
+        },
+        {
+          "date": "2026-11-02",
+          "description": "Con Ed Of NY Utility Payment Web ID 1300000000",
+          "amount_cents": -91493,
+          "check_number": null,
+          "printed_balance_cents": 263149
+        },
+        {
+          "date": "2026-11-02",
+          "description": "Mobile Deposit Ref Number 4471023",
+          "amount_cents": 325496,
+          "check_number": null,
+          "printed_balance_cents": 588645
+        },
+        {
+          "date": "2026-11-05",
+          "description": "Shell Oil 57442 Brooklyn NY Card 1234",
+          "amount_cents": -58634,
+          "check_number": null,
+          "printed_balance_cents": 530011
+        },
+        {
+          "date": "2026-11-05",
+          "description": "Intuit Quickbooks Online Subscription Card 1234",
+          "amount_cents": -80821,
+          "check_number": null,
+          "printed_balance_cents": 449190
+        },
+        {
+          "date": "2026-11-06",
+          "description": "Starbucks Store 01234 New York NY Card 1234",
+          "amount_cents": -93609,
+          "check_number": null,
+          "printed_balance_cents": 355581
+        },
+        {
+          "date": "2026-11-06",
+          "description": "Check 1072",
+          "amount_cents": -12945,
+          "check_number": "1072",
+          "printed_balance_cents": 342636
+        },
+        {
+          "date": "2026-11-06",
+          "description": "Payroll Northwind Traders PPD ID 9000123456 Direct Deposit",
+          "amount_cents": 403974,
+          "check_number": null,
+          "printed_balance_cents": 746610
+        },
+        {
+          "date": "2026-11-08",
+          "description": "Intuit Quickbooks Online Subscription Card 1234",
+          "amount_cents": -32667,
+          "check_number": null,
+          "printed_balance_cents": 713943
+        },
+        {
+          "date": "2026-11-08",
+          "description": "Amazon Mktplace Pmts Amzn.Com/Bill WA Card 1234",
+          "amount_cents": -63539,
+          "check_number": null,
+          "printed_balance_cents": 650404
+        },
+        {
+          "date": "2026-11-08",
+          "description": "Interest Payment",
+          "amount_cents": 105117,
+          "check_number": null,
+          "printed_balance_cents": 755521
+        },
+        {
+          "date": "2026-11-10",
+          "description": "Rent Payment Harborview Properties Web ID 4400012",
+          "amount_cents": -52276,
+          "check_number": null,
+          "printed_balance_cents": 703245
+        },
+        {
+          "date": "2026-11-10",
+          "description": "Zelle Payment From Maple Leaf Design LLC",
+          "amount_cents": 354037,
+          "check_number": null,
+          "printed_balance_cents": 1057282
+        },
+        {
+          "date": "2026-11-13",
+          "description": "Payroll Northwind Traders PPD ID 9000123456 Direct Deposit",
+          "amount_cents": 97398,
+          "check_number": null,
+          "printed_balance_cents": 1154680
+        },
+        {
+          "date": "2026-11-16",
+          "description": "Square Inc Deposit 261102 Brightside Cafe",
+          "amount_cents": 43641,
+          "check_number": null,
+          "printed_balance_cents": 1198321
+        },
+        {
+          "date": "2026-11-17",
+          "description": "Check 1073",
+          "amount_cents": -19682,
+          "check_number": "1073",
+          "printed_balance_cents": 1178639
+        },
+        {
+          "date": "2026-11-17",
+          "description": "Stripe Transfer ST-77AB2 Online Sales",
+          "amount_cents": 400176,
+          "check_number": null,
+          "printed_balance_cents": 1578815
+        },
+        {
+          "date": "2026-11-17",
+          "description": "Intuit Quickbooks Online Subscription Card 1234",
+          "amount_cents": -46054,
+          "check_number": null,
+          "printed_balance_cents": 1532761
+        },
+        {
+          "date": "2026-11-18",
+          "description": "Con Ed Of NY Utility Payment Web ID 1300000000",
+          "amount_cents": -12554,
+          "check_number": null,
+          "printed_balance_cents": 1520207
+        },
+        {
+          "date": "2026-11-19",
+          "description": "Square Inc Deposit 261102 Brightside Cafe",
+          "amount_cents": 47034,
+          "check_number": null,
+          "printed_balance_cents": 1567241
+        },
+        {
+          "date": "2026-11-19",
+          "description": "Intuit Quickbooks Online Subscription Card 1234",
+          "amount_cents": -23101,
+          "check_number": null,
+          "printed_balance_cents": 1544140
+        },
+        {
+          "date": "2026-11-21",
+          "description": "Costco Whse 0219 Brooklyn NY Card 1234",
+          "amount_cents": -49161,
+          "check_number": null,
+          "printed_balance_cents": 1494979
+        },
+        {
+          "date": "2026-11-22",
+          "description": "Zelle Payment To Riverside Landscaping Co",
+          "amount_cents": -57024,
+          "check_number": null,
+          "printed_balance_cents": 1437955
+        },
+        {
+          "date": "2026-11-22",
+          "description": "Con Ed Of NY Utility Payment Web ID 1300000000",
+          "amount_cents": -28288,
+          "check_number": null,
+          "printed_balance_cents": 1409667
+        },
+        {
+          "date": "2026-11-23",
+          "description": "Intuit Quickbooks Online Subscription Card 1234",
+          "amount_cents": -85458,
+          "check_number": null,
+          "printed_balance_cents": 1324209
+        },
+        {
+          "date": "2026-11-24",
+          "description": "ADP Payroll Fees ADP Fees PPD ID 9333006036",
+          "amount_cents": -3572,
+          "check_number": null,
+          "printed_balance_cents": 1320637
+        },
+        {
+          "date": "2026-11-25",
+          "description": "Interest Payment",
+          "amount_cents": 326656,
+          "check_number": null,
+          "printed_balance_cents": 1647293
+        },
+        {
+          "date": "2026-11-27",
+          "description": "Costco Whse 0219 Brooklyn NY Card 1234",
+          "amount_cents": -73735,
+          "check_number": null,
+          "printed_balance_cents": 1573558
+        },
+        {
+          "date": "2026-11-27",
+          "description": "Zelle Payment From Maple Leaf Design LLC",
+          "amount_cents": 394341,
+          "check_number": null,
+          "printed_balance_cents": 1967899
+        },
+        {
+          "date": "2026-11-29",
+          "description": "Payroll Northwind Traders PPD ID 9000123456 Direct Deposit",
+          "amount_cents": 50386,
+          "check_number": null,
+          "printed_balance_cents": 2018285
+        }
+      ]
+    },
+    {
+      "file": "creditunion_2026-11.pdf",
+      "path": "pdfs/creditunion_2026-11.pdf",
+      "bank_style": "creditunion_generic",
+      "category": "unknown_layout",
+      "scanned": false,
+      "pages": 1,
+      "period_start": "2026-11-01",
+      "period_end": "2026-11-30",
+      "account_last4": "4417",
+      "opening_cents": 64210,
+      "printed_closing_cents": -191296,
+      "computed_closing_cents": -191296,
+      "expected_diff_cents": 0,
+      "expected_status": "passed",
+      "expected_failure_mode": "none",
+      "continuity_group": "cu_4417",
+      "notes": "Generic unknown credit union text-layer PDF layout with Debit/Credit columns.",
+      "transactions": [
+        {
+          "date": "2026-11-02",
+          "description": "Rent Payment Harborview Properties Web ID 4400012",
+          "amount_cents": -2753,
+          "check_number": null,
+          "printed_balance_cents": 61457
+        },
+        {
+          "date": "2026-11-02",
+          "description": "Intuit Quickbooks Online Subscription Card 1234",
+          "amount_cents": -52100,
+          "check_number": null,
+          "printed_balance_cents": 9357
+        },
+        {
+          "date": "2026-11-02",
+          "description": "Payroll Northwind Traders PPD ID 9000123456 Direct Deposit",
+          "amount_cents": 60824,
+          "check_number": null,
+          "printed_balance_cents": 70181
+        },
+        {
+          "date": "2026-11-02",
+          "description": "Starbucks Store 01234 New York NY Card 1234",
+          "amount_cents": -42538,
+          "check_number": null,
+          "printed_balance_cents": 27643
+        },
+        {
+          "date": "2026-11-04",
+          "description": "Monthly Service Fee",
+          "amount_cents": -16734,
+          "check_number": null,
+          "printed_balance_cents": 10909
+        },
+        {
+          "date": "2026-11-06",
+          "description": "Starbucks Store 01234 New York NY Card 1234",
+          "amount_cents": -42146,
+          "check_number": null,
+          "printed_balance_cents": -31237
+        },
+        {
+          "date": "2026-11-06",
+          "description": "Payroll Northwind Traders PPD ID 9000123456 Direct Deposit",
+          "amount_cents": 69031,
+          "check_number": null,
+          "printed_balance_cents": 37794
+        },
+        {
+          "date": "2026-11-09",
+          "description": "Shell Oil 57442 Brooklyn NY Card 1234",
+          "amount_cents": -24216,
+          "check_number": null,
+          "printed_balance_cents": 13578
+        },
+        {
+          "date": "2026-11-10",
+          "description": "Con Ed Of NY Utility Payment Web ID 1300000000",
+          "amount_cents": -8148,
+          "check_number": null,
+          "printed_balance_cents": 5430
+        },
+        {
+          "date": "2026-11-14",
+          "description": "Costco Whse 0219 Brooklyn NY Card 1234",
+          "amount_cents": -50895,
+          "check_number": null,
+          "printed_balance_cents": -45465
+        },
+        {
+          "date": "2026-11-23",
+          "description": "Square Inc Deposit 261102 Brightside Cafe",
+          "amount_cents": 71741,
+          "check_number": null,
+          "printed_balance_cents": 26276
+        },
+        {
+          "date": "2026-11-24",
+          "description": "Zelle Payment To Riverside Landscaping Co",
+          "amount_cents": -35288,
+          "check_number": null,
+          "printed_balance_cents": -9012
+        },
+        {
+          "date": "2026-11-25",
+          "description": "Monthly Service Fee",
+          "amount_cents": -37016,
+          "check_number": null,
+          "printed_balance_cents": -46028
+        },
+        {
+          "date": "2026-11-27",
+          "description": "Intuit Quickbooks Online Subscription Card 1234",
+          "amount_cents": -37290,
+          "check_number": null,
+          "printed_balance_cents": -83318
+        },
+        {
+          "date": "2026-11-30",
+          "description": "Costco Whse 0219 Brooklyn NY Card 1234",
+          "amount_cents": -50621,
+          "check_number": null,
+          "printed_balance_cents": -133939
+        },
+        {
+          "date": "2026-11-30",
+          "description": "Check 1082",
+          "amount_cents": -57357,
+          "check_number": "1082",
+          "printed_balance_cents": -191296
+        }
+      ]
+    },
+    {
+      "file": "creditunion_scanned.pdf",
+      "path": "pdfs/creditunion_scanned.pdf",
+      "bank_style": "creditunion_generic",
+      "category": "ocr_vlm_scan",
+      "scanned": true,
+      "pages": 1,
+      "period_start": "2026-11-01",
+      "period_end": "2026-11-30",
+      "account_last4": "4417",
+      "opening_cents": 64210,
+      "printed_closing_cents": -191296,
+      "computed_closing_cents": -191296,
+      "expected_diff_cents": 0,
+      "expected_status": "passed",
+      "expected_failure_mode": "none",
+      "continuity_group": "cu_4417_scan",
+      "notes": "Image-only rasterized scan copy of creditunion_2026-11.pdf (no embedded text layer).",
+      "transactions": [
+        {
+          "date": "2026-11-02",
+          "description": "Rent Payment Harborview Properties Web ID 4400012",
+          "amount_cents": -2753,
+          "check_number": null,
+          "printed_balance_cents": 61457
+        },
+        {
+          "date": "2026-11-02",
+          "description": "Intuit Quickbooks Online Subscription Card 1234",
+          "amount_cents": -52100,
+          "check_number": null,
+          "printed_balance_cents": 9357
+        },
+        {
+          "date": "2026-11-02",
+          "description": "Payroll Northwind Traders PPD ID 9000123456 Direct Deposit",
+          "amount_cents": 60824,
+          "check_number": null,
+          "printed_balance_cents": 70181
+        },
+        {
+          "date": "2026-11-02",
+          "description": "Starbucks Store 01234 New York NY Card 1234",
+          "amount_cents": -42538,
+          "check_number": null,
+          "printed_balance_cents": 27643
+        },
+        {
+          "date": "2026-11-04",
+          "description": "Monthly Service Fee",
+          "amount_cents": -16734,
+          "check_number": null,
+          "printed_balance_cents": 10909
+        },
+        {
+          "date": "2026-11-06",
+          "description": "Starbucks Store 01234 New York NY Card 1234",
+          "amount_cents": -42146,
+          "check_number": null,
+          "printed_balance_cents": -31237
+        },
+        {
+          "date": "2026-11-06",
+          "description": "Payroll Northwind Traders PPD ID 9000123456 Direct Deposit",
+          "amount_cents": 69031,
+          "check_number": null,
+          "printed_balance_cents": 37794
+        },
+        {
+          "date": "2026-11-09",
+          "description": "Shell Oil 57442 Brooklyn NY Card 1234",
+          "amount_cents": -24216,
+          "check_number": null,
+          "printed_balance_cents": 13578
+        },
+        {
+          "date": "2026-11-10",
+          "description": "Con Ed Of NY Utility Payment Web ID 1300000000",
+          "amount_cents": -8148,
+          "check_number": null,
+          "printed_balance_cents": 5430
+        },
+        {
+          "date": "2026-11-14",
+          "description": "Costco Whse 0219 Brooklyn NY Card 1234",
+          "amount_cents": -50895,
+          "check_number": null,
+          "printed_balance_cents": -45465
+        },
+        {
+          "date": "2026-11-23",
+          "description": "Square Inc Deposit 261102 Brightside Cafe",
+          "amount_cents": 71741,
+          "check_number": null,
+          "printed_balance_cents": 26276
+        },
+        {
+          "date": "2026-11-24",
+          "description": "Zelle Payment To Riverside Landscaping Co",
+          "amount_cents": -35288,
+          "check_number": null,
+          "printed_balance_cents": -9012
+        },
+        {
+          "date": "2026-11-25",
+          "description": "Monthly Service Fee",
+          "amount_cents": -37016,
+          "check_number": null,
+          "printed_balance_cents": -46028
+        },
+        {
+          "date": "2026-11-27",
+          "description": "Intuit Quickbooks Online Subscription Card 1234",
+          "amount_cents": -37290,
+          "check_number": null,
+          "printed_balance_cents": -83318
+        },
+        {
+          "date": "2026-11-30",
+          "description": "Costco Whse 0219 Brooklyn NY Card 1234",
+          "amount_cents": -50621,
+          "check_number": null,
+          "printed_balance_cents": -133939
+        },
+        {
+          "date": "2026-11-30",
+          "description": "Check 1082",
+          "amount_cents": -57357,
+          "check_number": "1082",
+          "printed_balance_cents": -191296
+        }
+      ]
+    },
+    {
+      "file": "case_a_clean_balanced.pdf",
+      "path": "pdfs/case_a_clean_balanced.pdf",
+      "bank_style": "chase_style",
+      "category": "reconciliation_benchmark",
+      "scanned": false,
+      "pages": 1,
+      "period_start": "2026-01-01",
+      "period_end": "2026-01-31",
+      "account_last4": "0101",
+      "opening_cents": 100000,
+      "printed_closing_cents": 110000,
+      "computed_closing_cents": 110000,
+      "expected_diff_cents": 0,
+      "expected_status": "passed",
+      "expected_failure_mode": "none",
+      "continuity_group": "bench_a",
+      "notes": "Baseline balanced statement: $1,000.00 + $250.00 - $150.00 = $1,100.00.",
+      "transactions": [
+        {
+          "date": "2026-01-05",
+          "description": "SYNTHETIC SAMPLE - Deposit Maple Leaf Design",
+          "amount_cents": 25000,
+          "check_number": null,
+          "printed_balance_cents": 125000
+        },
+        {
+          "date": "2026-01-18",
+          "description": "SYNTHETIC SAMPLE - Utility Payment Con Ed",
+          "amount_cents": -15000,
+          "check_number": null,
+          "printed_balance_cents": 110000
+        }
+      ]
+    },
+    {
+      "file": "case_b_jan.pdf",
+      "path": "pdfs/case_b_jan.pdf",
+      "bank_style": "chase_style",
+      "category": "continuity_benchmark",
+      "scanned": false,
+      "pages": 1,
+      "period_start": "2026-01-01",
+      "period_end": "2026-01-31",
+      "account_last4": "0102",
+      "opening_cents": 100000,
+      "printed_closing_cents": 110000,
+      "computed_closing_cents": 110000,
+      "expected_diff_cents": 0,
+      "expected_status": "passed",
+      "expected_failure_mode": "none",
+      "continuity_group": "bench_b",
+      "notes": "January statement of same account as case_b_mar.pdf (balanced).",
+      "transactions": [
+        {
+          "date": "2026-01-05",
+          "description": "SYNTHETIC SAMPLE - Deposit Maple Leaf Design",
+          "amount_cents": 25000,
+          "check_number": null,
+          "printed_balance_cents": 125000
+        },
+        {
+          "date": "2026-01-18",
+          "description": "SYNTHETIC SAMPLE - Utility Payment Con Ed",
+          "amount_cents": -15000,
+          "check_number": null,
+          "printed_balance_cents": 110000
+        }
+      ]
+    },
+    {
+      "file": "case_b_mar.pdf",
+      "path": "pdfs/case_b_mar.pdf",
+      "bank_style": "chase_style",
+      "category": "continuity_benchmark",
+      "scanned": false,
+      "pages": 1,
+      "period_start": "2026-03-01",
+      "period_end": "2026-03-31",
+      "account_last4": "0102",
+      "opening_cents": 110000,
+      "printed_closing_cents": 120000,
+      "computed_closing_cents": 120000,
+      "expected_diff_cents": 0,
+      "expected_status": "passed",
+      "expected_failure_mode": "none",
+      "continuity_group": "bench_b",
+      "notes": "March statement; balances tie ($1,100 -> $1,200) yet February (2026-02-01..2026-02-28) is missing.",
+      "transactions": [
+        {
+          "date": "2026-03-12",
+          "description": "SYNTHETIC SAMPLE - Deposit Brightside Cafe",
+          "amount_cents": 10000,
+          "check_number": null,
+          "printed_balance_cents": 120000
+        }
+      ]
+    },
+    {
+      "file": "case_c_closing_off_10.pdf",
+      "path": "pdfs/case_c_closing_off_10.pdf",
+      "bank_style": "chase_style",
+      "category": "reconciliation_benchmark",
+      "scanned": false,
+      "pages": 1,
+      "period_start": "2026-01-01",
+      "period_end": "2026-01-31",
+      "account_last4": "0103",
+      "opening_cents": 100000,
+      "printed_closing_cents": 111000,
+      "computed_closing_cents": 110000,
+      "expected_diff_cents": -1000,
+      "expected_status": "failed",
+      "expected_failure_mode": "totals_mismatch_10_usd",
+      "continuity_group": "bench_c",
+      "notes": "Every row balance agrees, but printed closing balance is $1,110.00 instead of $1,100.00 (-$10.00 diff).",
+      "transactions": [
+        {
+          "date": "2026-01-05",
+          "description": "SYNTHETIC SAMPLE - Deposit Maple Leaf Design",
+          "amount_cents": 25000,
+          "check_number": null,
+          "printed_balance_cents": 125000
+        },
+        {
+          "date": "2026-01-18",
+          "description": "SYNTHETIC SAMPLE - Utility Payment Con Ed",
+          "amount_cents": -15000,
+          "check_number": null,
+          "printed_balance_cents": 110000
+        }
+      ]
+    },
+    {
+      "file": "case_d_1cent_mismatch.pdf",
+      "path": "pdfs/case_d_1cent_mismatch.pdf",
+      "bank_style": "chase_style",
+      "category": "reconciliation_benchmark",
+      "scanned": false,
+      "pages": 1,
+      "period_start": "2026-01-01",
+      "period_end": "2026-01-31",
+      "account_last4": "0104",
+      "opening_cents": 100000,
+      "printed_closing_cents": 110001,
+      "computed_closing_cents": 110000,
+      "expected_diff_cents": -1,
+      "expected_status": "failed",
+      "expected_failure_mode": "totals_mismatch_1_cent",
+      "continuity_group": "bench_d",
+      "notes": "Printed closing is off by $0.01 ($1,100.01 vs $1,100.00); tests strict 0-cent tolerance.",
+      "transactions": [
+        {
+          "date": "2026-01-05",
+          "description": "SYNTHETIC SAMPLE - Deposit Maple Leaf Design",
+          "amount_cents": 25000,
+          "check_number": null,
+          "printed_balance_cents": 125000
+        },
+        {
+          "date": "2026-01-18",
+          "description": "SYNTHETIC SAMPLE - Utility Payment Con Ed",
+          "amount_cents": -15000,
+          "check_number": null,
+          "printed_balance_cents": 110000
+        }
+      ]
+    },
+    {
+      "file": "case_e_flipped_sign.pdf",
+      "path": "pdfs/case_e_flipped_sign.pdf",
+      "bank_style": "chase_style",
+      "category": "reconciliation_benchmark",
+      "scanned": false,
+      "pages": 1,
+      "period_start": "2026-01-01",
+      "period_end": "2026-01-31",
+      "account_last4": "0105",
+      "opening_cents": 100000,
+      "printed_closing_cents": 110000,
+      "computed_closing_cents": 60000,
+      "expected_diff_cents": -50000,
+      "expected_status": "failed",
+      "expected_failure_mode": "flipped_sign",
+      "continuity_group": "bench_e",
+      "notes": "Deposit (+$250.00) printed as withdrawal (-$250.00) while closing stays $1,100.00.",
+      "transactions": [
+        {
+          "date": "2026-01-05",
+          "description": "SYNTHETIC SAMPLE - Deposit Maple Leaf Design",
+          "amount_cents": -25000,
+          "check_number": null,
+          "printed_balance_cents": 125000
+        },
+        {
+          "date": "2026-01-18",
+          "description": "SYNTHETIC SAMPLE - Utility Payment Con Ed",
+          "amount_cents": -15000,
+          "check_number": null,
+          "printed_balance_cents": 110000
+        }
+      ]
+    },
+    {
+      "file": "case_f_corrupt_running_balance.pdf",
+      "path": "pdfs/case_f_corrupt_running_balance.pdf",
+      "bank_style": "chase_style",
+      "category": "reconciliation_benchmark",
+      "scanned": false,
+      "pages": 1,
+      "period_start": "2026-11-01",
+      "period_end": "2026-11-30",
+      "account_last4": "0002",
+      "opening_cents": 300000,
+      "printed_closing_cents": 100961,
+      "computed_closing_cents": 100961,
+      "expected_diff_cents": 0,
+      "expected_status": "failed",
+      "expected_failure_mode": "row_running_balance_corrupted",
+      "continuity_group": "bench_f",
+      "notes": "Summary totals still balance, but printed running balance at row index 7 is corrupted by +$100.00.",
+      "transactions": [
+        {
+          "date": "2026-11-02",
+          "description": "Intuit Quickbooks Online Subscription Card 1234",
+          "amount_cents": -34278,
+          "check_number": null,
+          "printed_balance_cents": 265722
+        },
+        {
+          "date": "2026-11-02",
+          "description": "Amazon Mktplace Pmts Amzn.Com/Bill WA Card 1234",
+          "amount_cents": -33577,
+          "check_number": null,
+          "printed_balance_cents": 232145
+        },
+        {
+          "date": "2026-11-02",
+          "description": "Zelle Payment To Riverside Landscaping Co",
+          "amount_cents": -53593,
+          "check_number": null,
+          "printed_balance_cents": 178552
+        },
+        {
+          "date": "2026-11-03",
+          "description": "Costco Whse 0219 Brooklyn NY Card 1234",
+          "amount_cents": -52780,
+          "check_number": null,
+          "printed_balance_cents": 125772
+        },
+        {
+          "date": "2026-11-09",
+          "description": "Con Ed Of NY Utility Payment Web ID 1300000000",
+          "amount_cents": -71357,
+          "check_number": null,
+          "printed_balance_cents": 54415
+        },
+        {
+          "date": "2026-11-10",
+          "description": "Check 1057",
+          "amount_cents": -69787,
+          "check_number": "1057",
+          "printed_balance_cents": -15372
+        },
+        {
+          "date": "2026-11-12",
+          "description": "Check 1058",
+          "amount_cents": -96656,
+          "check_number": "1058",
+          "printed_balance_cents": -112028
+        },
+        {
+          "date": "2026-11-12",
+          "description": "Con Ed Of NY Utility Payment Web ID 1300000000",
+          "amount_cents": -89566,
+          "check_number": null,
+          "printed_balance_cents": -191594
+        },
+        {
+          "date": "2026-11-13",
+          "description": "Rent Payment Harborview Properties Web ID 4400012",
+          "amount_cents": -30056,
+          "check_number": null,
+          "printed_balance_cents": -231650
+        },
+        {
+          "date": "2026-11-15",
+          "description": "ADP Payroll Fees ADP Fees PPD ID 9333006036",
+          "amount_cents": -74096,
+          "check_number": null,
+          "printed_balance_cents": -305746
+        },
+        {
+          "date": "2026-11-16",
+          "description": "Check 1060",
+          "amount_cents": -90765,
+          "check_number": "1060",
+          "printed_balance_cents": -396511
+        },
+        {
+          "date": "2026-11-17",
+          "description": "Check 1059",
+          "amount_cents": -115418,
+          "check_number": "1059",
+          "printed_balance_cents": -511929
+        },
+        {
+          "date": "2026-11-18",
+          "description": "ADP Payroll Fees ADP Fees PPD ID 9333006036",
+          "amount_cents": -40834,
+          "check_number": null,
+          "printed_balance_cents": -552763
+        },
+        {
+          "date": "2026-11-20",
+          "description": "Zelle Payment From Maple Leaf Design LLC",
+          "amount_cents": 63833,
+          "check_number": null,
+          "printed_balance_cents": -488930
+        },
+        {
+          "date": "2026-11-22",
+          "description": "Mobile Deposit Ref Number 4471023",
+          "amount_cents": 175502,
+          "check_number": null,
+          "printed_balance_cents": -313428
+        },
+        {
+          "date": "2026-11-22",
+          "description": "Stripe Transfer ST-77AB2 Online Sales",
+          "amount_cents": 259488,
+          "check_number": null,
+          "printed_balance_cents": -53940
+        },
+        {
+          "date": "2026-11-22",
+          "description": "Zelle Payment To Riverside Landscaping Co",
+          "amount_cents": -40954,
+          "check_number": null,
+          "printed_balance_cents": -94894
+        },
+        {
+          "date": "2026-11-28",
+          "description": "ADP Payroll Fees ADP Fees PPD ID 9333006036",
+          "amount_cents": -79269,
+          "check_number": null,
+          "printed_balance_cents": -174163
+        },
+        {
+          "date": "2026-11-29",
+          "description": "Con Ed Of NY Utility Payment Web ID 1300000000",
+          "amount_cents": -62619,
+          "check_number": null,
+          "printed_balance_cents": -236782
+        },
+        {
+          "date": "2026-11-30",
+          "description": "Interest Payment",
+          "amount_cents": 337743,
+          "check_number": null,
+          "printed_balance_cents": 100961
+        }
+      ]
+    },
+    {
+      "file": "case_g_missing_row.pdf",
+      "path": "pdfs/case_g_missing_row.pdf",
+      "bank_style": "chase_style",
+      "category": "reconciliation_benchmark",
+      "scanned": false,
+      "pages": 1,
+      "period_start": "2026-01-01",
+      "period_end": "2026-01-31",
+      "account_last4": "0107",
+      "opening_cents": 100000,
+      "printed_closing_cents": 110000,
+      "computed_closing_cents": 125000,
+      "expected_diff_cents": 15000,
+      "expected_status": "failed",
+      "expected_failure_mode": "missing_row",
+      "continuity_group": "bench_g",
+      "notes": "Only 1 of 2 transactions appears in detail table while printed closing remains $1,100.00 (+$150.00 diff).",
+      "transactions": [
+        {
+          "date": "2026-01-05",
+          "description": "SYNTHETIC SAMPLE - Deposit Maple Leaf Design",
+          "amount_cents": 25000,
+          "check_number": null,
+          "printed_balance_cents": 125000
+        }
+      ]
+    },
+    {
+      "file": "case_h_no_running_balance.pdf",
+      "path": "pdfs/case_h_no_running_balance.pdf",
+      "bank_style": "chase_style",
+      "category": "reconciliation_benchmark",
+      "scanned": false,
+      "pages": 1,
+      "period_start": "2026-01-01",
+      "period_end": "2026-01-31",
+      "account_last4": "0106",
+      "opening_cents": 100000,
+      "printed_closing_cents": 110000,
+      "computed_closing_cents": 110000,
+      "expected_diff_cents": 0,
+      "expected_status": "passed",
+      "expected_failure_mode": "none",
+      "continuity_group": "bench_h",
+      "notes": "Valid statement omitting running balance column; rows layer should be reported as not_provided.",
+      "transactions": [
+        {
+          "date": "2026-01-05",
+          "description": "SYNTHETIC SAMPLE - Deposit Maple Leaf Design",
+          "amount_cents": 25000,
+          "check_number": null,
+          "printed_balance_cents": null
+        },
+        {
+          "date": "2026-01-18",
+          "description": "SYNTHETIC SAMPLE - Utility Payment Con Ed",
+          "amount_cents": -15000,
+          "check_number": null,
+          "printed_balance_cents": null
+        }
+      ]
+    },
+    {
+      "file": "case_i_offsetting_blindspot.pdf",
+      "path": "pdfs/case_i_offsetting_blindspot.pdf",
+      "bank_style": "chase_style",
+      "category": "reconciliation_benchmark",
+      "scanned": false,
+      "pages": 1,
+      "period_start": "2026-01-01",
+      "period_end": "2026-01-31",
+      "account_last4": "0108",
+      "opening_cents": 100000,
+      "printed_closing_cents": 110000,
+      "computed_closing_cents": 110000,
+      "expected_diff_cents": 0,
+      "expected_status": "passed",
+      "expected_failure_mode": "known_blind_spot_offsetting_error",
+      "continuity_group": "bench_i",
+      "notes": "Intentional math blind spot: +$50 and -$50 offsetting errors with no running balance still sum to $1,100.00.",
+      "transactions": [
+        {
+          "date": "2026-01-05",
+          "description": "SYNTHETIC SAMPLE - Deposit Maple Leaf Design",
+          "amount_cents": 30000,
+          "check_number": null,
+          "printed_balance_cents": null
+        },
+        {
+          "date": "2026-01-18",
+          "description": "SYNTHETIC SAMPLE - Utility Payment Con Ed",
+          "amount_cents": -20000,
+          "check_number": null,
+          "printed_balance_cents": null
+        }
+      ]
+    }
+  ]
+}
